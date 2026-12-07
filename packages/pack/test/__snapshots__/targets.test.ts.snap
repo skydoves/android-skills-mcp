@@ -19,7 +19,7 @@ _Instructions to make or update an app's UI so that it ",
 
 exports[`target 'aider' > output paths and sizes match snapshot 1`] = `
 [
-  "CONVENTIONS.md	316910B",
+  "CONVENTIONS.md	722112B",
 ]
 `;
 
@@ -28,7 +28,7 @@ exports[`target 'claude-code' > first 200 chars of every file match snapshot 1`]
   "adaptive/SKILL.md": "---
 name: adaptive
 description: |-
-  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto and XR. ",
+  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR.",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md": "
 ",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md": "
@@ -47,9 +47,19 @@ description: |-
 ",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md": "
 ",
-  "adaptive/references/android/develop/ui/compose/tooling/debug.md": "
-",
   "adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md": "
+",
+  "adaptive/references/android/guide/navigation/navigation-3/save-state.md": "
+",
+  "adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md": "
+",
+  "adaptive/references/custom_cursors.md": "
+",
+  "adaptive/references/foldable-tabletop.md": "
+",
+  "adaptive/references/keyboard_shortcuts.md": "
+",
+  "adaptive/references/tooltips.md": "
 ",
   "agp-9-upgrade/SKILL.md": "---
 name: agp-9-upgrade
@@ -71,24 +81,58 @@ description: |-
 name: android-cli
 description: |-
   Provides instructions for installing and using the \`android\` CLI. The \`android\` command-line tool is a critical tool for Android development and helps you creat",
-  "android-cli/references/interact.md": "
-",
-  "android-cli/references/journeys.md": "
+  "android-for-cars-parked-apps/SKILL.md": "---
+name: android-for-cars-parked-apps
+description: |-
+  Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS. Covers ma",
+  "android-for-cars-parked-apps/references/android/docs/quality-guidelines/car-app-quality/index.md": "
 ",
   "android-intent-security/SKILL.md": "---
 name: android-intent-security
 description: |-
-  Best practices for Android Intent security. Use this skill when auditing component configurations in AndroidManifest.xml activities, services, recei",
+  Audits, detects, and remediates Android Intent and component security vulnerabilities. Use this skill when auditing component configurations in Andr",
+  "android-jni-security/SKILL.md": "---
+name: android-jni-security
+description: |-
+  Audits, detects, and remediates Android JNI and native C/C++ boundary security vulnerabilities. Use this skill when reviewing, auditing, hardening, or ",
+  "android-jni-security/references/android/ndk/guides/jni-tips.md": "
+",
+  "android-jni-security/references/android/privacy-and-security/risks/hardcoded-cryptographic-secrets.md": "
+",
+  "android-jni-security/references/android/privacy-and-security/risks/use-of-native-code.md": "
+",
+  "android-permissions-security/SKILL.md": "---
+name: android-permissions-security
+description: |-
+  Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, de",
+  "android-permissions-security/references/android/guide/topics/manifest/permission-element.md": "
+",
+  "android-permissions-security/references/android/guide/topics/permissions/overview.md": "
+",
+  "android-permissions-security/references/android/privacy-and-security/risks/sender-of-pending-intents.md": "
+",
+  "android-permissions-security/references/android/training/permissions/requesting.md": "
+",
   "android-profiler/SKILL.md": "---
 name: android-profiler
 description: |-
-  Manages Android performance profiling and debugging. Triggers when the user asks to record or analyze Android performance data, such as system traces, heap",
+  Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces a",
   "android-profiler/references/env_setup.md": "
+",
+  "anr-audit-and-fix/SKILL.md": "---
+name: anr-audit-and-fix
+description: |-
+  Audits Android codebases for ANR risks and diagnoses ANR stack dumps. Use this skill when scanning Android code for ANR risks or triaging ANR stack dumps.",
+  "anr-audit-and-fix/references/anr_trace_report_template.md": "
+",
+  "anr-audit-and-fix/references/risk_analysis_guide.md": "
+",
+  "anr-audit-and-fix/references/trace_analysis_guide.md": "
 ",
   "appfunctions/SKILL.md": "---
 name: appfunctions
 description: |-
-  Analyzes Android apps to identify key user workflows for AppFunctions such as creating a note, playing media, or sending an automated or AI agent triggered mes",
+  Analyzes Android apps to find user workflows to expose as AppFunctions, such as creating a note, playing media, or sending a message. AI agents, voice commands",
   "appfunctions/references/adb-interaction-testing.md": "
 ",
   "appfunctions/references/context.md": "
@@ -129,27 +173,43 @@ description: |-
 ",
   "camerax/references/xr.md": "
 ",
+  "credential-holder/SKILL.md": "---
+name: credential-holder
+description: |-
+  Implement digital credential holder (wallet) registration, presentation, and issuance handling in an Android app using the Jetpack Credential Manager Regi",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/about-storing-digital-credentials.md": "
+",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/handle-credential-issuance.md": "
+",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/present-credentials.md": "
+",
+  "credential-issuer/SKILL.md": "---
+name: credential-issuer
+description: |-
+  Issue digital credentials to user holder wallets from an Android issuer app over OpenID4VCI using Jetpack Credential Manager and hardware-backed Android K",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/issue-credentials.md": "
+",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/keystore-attestation.md": "
+",
+  "credential-issuer/references/android/identity/digital-credentials/index.md": "
+",
+  "credential-verifier/SKILL.md": "---
+name: credential-verifier
+description: |-
+  Request and verify digital credentials (such as ISO mdoc mobile driver's licenses and SD-JWT credentials) from a holder wallet in an Android app or WebV",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/request-credential.md": "
+",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/webview-request.md": "
+",
+  "credential-verifier/references/android/identity/digital-credentials/index.md": "
+",
+  "credential-verifier/references/android/identity/digital-credentials/trust-safety.md": "
+",
   "display-glasses-with-jetpack-compose-glimmer/SKILL.md": "---
 name: display-glasses-with-jetpack-compose-glimmer
 description: |-
   Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. ",
   "display-glasses-with-jetpack-compose-glimmer/references/android/design/ui/ai-glasses/guides/interaction/inputs.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/buttons.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/cards.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/focus.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/icons.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/text.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/title-chips.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md": "
 ",
   "display-glasses-with-jetpack-compose-glimmer/references/button-samples-source.md": "
 ",
@@ -259,15 +319,345 @@ description: |-
 ",
   "engage-sdk-integration/references/troubleshooting.md": "
 ",
+  "glance-appwidget-updates-and-memory/SKILL.md": "---
+name: glance-appwidget-updates-and-memory
+description: |-
+  Manages Android AppWidget state updates, background syncs, and RemoteViews bitmap memory limits with Jetpack Glance (androidx.glance:gla",
+  "glance-appwidget-updates-and-memory/references/AndroidManifest.xml": "
+",
+  "glance-appwidget-updates-and-memory/references/ClassicWidgetImageUpdater.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/FeedCollectionGlanceWidget.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/SampleGlanceWidget.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/WidgetBitmapUtils.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/WidgetStateAndActions.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/android/about/versions/17/behavior-changes-17.md": "
+",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/compose/glance/create-app-widget.md": "
+",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/views/appwidgets/index.md": "
+",
+  "glance-appwidget-updates-and-memory/references/proguard-rules.pro": "
+",
+  "glance-appwidget-updates-and-memory/references/res/xml/file_paths.xml": "
+",
+  "glance-appwidget-updates-and-memory/references/res/xml/sample_widget_info.xml": "
+",
+  "glance-canonical-layouts/SKILL.md": "---
+name: glance-canonical-layouts
+description: |-
+  Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to imp",
+  "glance-canonical-layouts/references/ActionDemonstrationActivity.kt": "
+",
+  "glance-canonical-layouts/references/CanonicalLayoutActivity.kt": "
+",
+  "glance-canonical-layouts/references/CollectionsKtx.kt": "
+",
+  "glance-canonical-layouts/references/collections/ActionListAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/CheckListAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/ImageGridAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/ImageTextListAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeActionListDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeCheckListDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeImageGridDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeImageTextListDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ActionListLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/CheckListLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/EmptyListContent.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ImageGridLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ImageTextListLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ListItem.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/NoDataContent.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyColumn.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyVerticalGrid.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/VerticalListItem.kt": "
+",
+  "glance-canonical-layouts/references/res/drawable/four_side_cookie_background.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_ac_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_add_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_app_logo.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_arrow_right_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_bulb_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_camera_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_checked_circle_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_circle_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_delete_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_door_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_edit_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_file_upload_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_grid_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_heart_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_home_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_image_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_info_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_mic_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_no_data_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_pin_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_power_settings_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_refresh_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_scrim_gradient.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_search_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_share_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_snooze_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_text_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_thermostat_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_videocam_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/values/dimens.xml": "
+",
+  "glance-canonical-layouts/references/res/values/strings.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_action_list_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_check_list_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_expressive_toolbar_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_full_bleed_image_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_image_grid_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_image_text_list_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_long_text_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_search_toolbar_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_text_with_image_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_toolbar_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/text/FullBleedImageAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/text/LongTextAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/text/TextWithImageAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/text/data/FakeLongTextRespository.kt": "
+",
+  "glance-canonical-layouts/references/text/data/FakeTextWithImageRepository.kt": "
+",
+  "glance-canonical-layouts/references/text/layout/FullBleedImageLayout.kt": "
+",
+  "glance-canonical-layouts/references/text/layout/LongTextLayout.kt": "
+",
+  "glance-canonical-layouts/references/text/layout/TextWithImageLayout.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/ExpressiveToolbarAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/SearchToolBarAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/ToolBarAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/Buttons.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/ExpressiveToolbarLayout.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/LayoutComponents.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/SearchToolBarLayout.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/ToolBarLayout.kt": "
+",
+  "glance-canonical-layouts/references/ui/theme/Color.kt": "
+",
+  "glance-canonical-layouts/references/ui/theme/Theme.kt": "
+",
+  "glance-canonical-layouts/references/ui/theme/Type.kt": "
+",
+  "glance-canonical-layouts/references/utils/ActionUtils.kt": "
+",
+  "glance-canonical-layouts/references/utils/FontUtils.kt": "
+",
+  "glance-canonical-layouts/references/utils/ImageAspectRatio.kt": "
+",
+  "glance-canonical-layouts/references/utils/ImageUtils.kt": "
+",
+  "glance-canonical-layouts/references/utils/PreviewAnnotations.kt": "
+",
+  "ink-app-builder/SKILL.md": "---
+name: ink-app-builder
+description: |-
+  Adds inking and freehand drawing capabilities to an Android app using Jetpack Ink (androidx.ink) and Compose. Use this skill when implementing stylus or tou",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-draw-stroke.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-geometry-apis.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-setup.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-state-preservation.md": "
+",
+  "ink-app-builder/references/drawing-and-brushes.md": "
+",
+  "ink-app-builder/references/editing-and-architecture.md": "
+",
+  "ink-app-builder/references/persistence-and-advanced.md": "
+",
+  "ink-custom-brush-builder/SKILL.md": "---
+name: ink-custom-brush-builder
+description: |-
+  Creates custom BrushFamily definitions for an Android app using Jetpack Ink (androidx.ink 1.1.0-alpha03 and higher). Use this skill when configurin",
+  "ink-custom-brush-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md": "
+",
+  "ink-custom-brush-builder/references/brush-behaviors.md": "
+",
+  "ink-custom-brush-builder/references/brush-structure.md": "
+",
+  "ink-custom-brush-builder/references/examples.md": "
+",
+  "ink-custom-brush-builder/references/textures-and-serialization.md": "
+",
+  "ios-to-android/SKILL.md": "---
+name: ios-to-android
+description: |-
+  Use for ANY task that ports or implements Android functionality from an iOS/Swift codebase — including single-feature tasks (BLE scanning, location/GPS track",
+  "ios-to-android/references/analysis-and-project-audit.md": "
+",
+  "ios-to-android/references/architecture-and-viewmodels.md": "
+",
+  "ios-to-android/references/background-tasks-workmanager.md": "
+",
+  "ios-to-android/references/bluetooth-ble.md": "
+",
+  "ios-to-android/references/camera-camerax.md": "
+",
+  "ios-to-android/references/database-coredata-to-room.md": "
+",
+  "ios-to-android/references/dependencies-and-concurrency.md": "
+",
+  "ios-to-android/references/dependency-injection-hilt.md": "
+",
+  "ios-to-android/references/health-connect.md": "
+",
+  "ios-to-android/references/in-app-billing.md": "
+",
+  "ios-to-android/references/location-fusedprovider.md": "
+",
+  "ios-to-android/references/navigation-compose.md": "
+",
+  "ios-to-android/references/permissions-runtime.md": "
+",
+  "ios-to-android/references/preferences-datastore.md": "
+",
+  "ios-to-android/references/project-setup-and-gradle.md": "
+",
+  "ios-to-android/references/push-notifications-fcm.md": "
+",
+  "ios-to-android/references/resources-and-assets.md": "
+",
+  "ios-to-android/references/screenshots-screengrab.md": "
+",
+  "ios-to-android/references/state-and-reactive-flows.md": "
+",
+  "ios-to-android/references/testing-unit-and-compose.md": "
+",
+  "ios-to-android/references/ui-animations.md": "
+",
+  "ios-to-android/references/ui-layout-swiftui-to-compose.md": "
+",
+  "jetpack-compose-performance/SKILL.md": "---
+name: jetpack-compose-performance
+description: |-
+  Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomp",
+  "jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md": "
+",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md": "
+",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md": "
+",
+  "jetpack-compose-performance/references/animation.md": "
+",
+  "jetpack-compose-performance/references/effects-and-threading.md": "
+",
+  "jetpack-compose-performance/references/graphics-performance.md": "
+",
+  "jetpack-compose-performance/references/layouts.md": "
+",
+  "jetpack-compose-performance/references/lazy-layouts.md": "
+",
+  "jetpack-compose-performance/references/state-and-stability.md": "
+",
   "leanback-to-compose-tv-migration/SKILL.md": "---
 name: leanback-to-compose-tv-migration
 description: |-
-  Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android Views, or S",
+  Migrate Android TV apps from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV (androidx.tv). Use w",
   "leanback-to-compose-tv-migration/references/android/training/tv/get-started/navigation.md": "
 ",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/browse.md": "
 ",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/index.md": "
+",
+  "litert-lm/SKILL.md": "---
+name: litert-lm
+description: |-
+  Builds an Android app running an open text LLM on-device (CPU or GPU) with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use it for a c",
+  "litert-lm/references/android/google/play/on-device-ai.md": "
+",
+  "litert-lm/references/get-a-model.md": "
+",
+  "litert-runtime/SKILL.md": "---
+name: litert-runtime
+description: |-
+  Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin with the CompiledModel API (CPU, GPU). Use it for any Android LiteRT or .",
+  "litert-runtime/references/android/google/play/on-device-ai.md": "
+",
+  "litert-runtime/references/migration.md": "
+",
+  "litert-runtime/references/play-services.md": "
+",
+  "litert-runtime/references/verify.md": "
 ",
   "media3-cast-integration/SKILL.md": "---
 name: media3-cast-integration
@@ -301,6 +691,14 @@ description: |-
 name: ml-kit-genai-prompt-api
 description: |-
   Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use stru",
+  "mlkit-agent-api/SKILL.md": "---
+name: mlkit-agent-api
+description: |-
+  Builds autonomous on-device agentic workflows in Android apps using the ML Kit GenAI Agent API powered by Gemini Nano and AICore. Use this skill when implem",
+  "mlkit-agent-api/references/session_lifecycle.md": "
+",
+  "mlkit-agent-api/references/tools_and_functions.md": "
+",
   "navigation-3/SKILL.md": "---
 name: navigation-3
 description: |-
@@ -315,6 +713,8 @@ description: |-
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicparcelable.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicsaveable.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/bottomsheet.md": "
@@ -325,7 +725,13 @@ description: |-
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-compositefilter.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-custommatcher.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-deeplinkkey.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-serializer.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-staticuri.md": "
 ",
@@ -334,6 +740,12 @@ description: |-
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-uriarguments.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialog.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialogscenedecorator.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dynamicfeature.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/interop.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/lifecycle-owner.md": "
 ",
@@ -347,15 +759,23 @@ description: |-
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/multiple-backstacks.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/navscenedecorator.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/passingarguments.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-event.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-serializable.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/retain.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/sharedviewmodel.md": "
 ",
   "navigation-3/references/android/guide/navigation/type-safe-destinations.md": "
 ",
@@ -371,6 +791,14 @@ description: |-
 ",
   "navigation-event/references/android/guide/navigation/navigation-event/setup.md": "
 ",
+  "phone-number-verification/SKILL.md": "---
+name: phone-number-verification
+description: |-
+  Verify user phone numbers without SMS in an Android app using the Credential Manager DigitalCredential API, OpenID4VP, and carrier-issued TS.43 to",
+  "phone-number-verification/references/android/identity/digital-credentials/credential-verifier/about-verifying-phone-numbers.md": "
+",
+  "phone-number-verification/references/android/identity/digital-credentials/implement-phone-number-verification.md": "
+",
   "play-billing-library-version-upgrade/SKILL.md": "---
 name: play-billing-library-version-upgrade
 description: |-
@@ -385,25 +813,31 @@ description: |-
 name: play-policy-insights
 description: |-
   Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store ",
+  "projected-hardware/SKILL.md": "---
+name: projected-hardware
+description: |-
+  Provides instructions and workflows for accessing and managing hardware on Android XR projected devices, such as audio glasses and display glasses. Use t",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md": "
+",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/check-availability.md": "
+",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/support-different-types.md": "
+",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md": "
+",
   "r8-analyzer/SKILL.md": "---
 name: r8-analyzer
 description: |-
-  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use when ",
-  "r8-analyzer/references/CONFIGURATION-ANALYZER.md": "
-",
+  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this ",
   "r8-analyzer/references/CONFIGURATION.md": "
 ",
-  "r8-analyzer/references/KEEP-RULES-IMPACT-HIERARCHY.md": "
+  "r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md": "
 ",
-  "r8-analyzer/references/REDUNDANT-RULES.md": "
-",
-  "r8-analyzer/references/REFLECTION-GUIDE.md": "
+  "r8-analyzer/references/INSPECT-RULES.md": "
 ",
   "r8-analyzer/references/REPORT_FORMAT.md": "
 ",
   "r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md": "
-",
-  "r8-analyzer/references/android/training/testing/other-components/ui-automator.md": "
 ",
   "restore-credentials/SKILL.md": "---
 name: restore-credentials
@@ -415,25 +849,17 @@ description: |-
 ",
   "restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md": "
 ",
-  "styles/SKILL.md": "---
-name: styles
-description: |-
-  Use this skill to integrate the Jetpack Compose Styles API into an Android project. This skill guides you through upgrading dependencies, setting up component themes",
-  "styles/references/android/develop/ui/compose/designsystems/custom.md": "
+  "restore-credentials/references/android/identity/sign-in/test-restore-credentials.md": "
 ",
-  "styles/references/android/develop/ui/compose/styles/fundamentals.md": "
-",
-  "styles/references/android/develop/ui/compose/styles/state-animations.md": "
-",
-  "styles/references/android/develop/ui/compose/styles/styles-vs-modifiers.md": "
-",
-  "styles/references/android/develop/ui/compose/styles/theming.md": "
+  "restore-credentials/references/android/studio/preview/backup-restore-testing.md": "
 ",
   "testing-setup/SKILL.md": "---
 name: testing-setup
 description: |-
-  Analyze and create a testing strategy for native Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tes",
+  Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, scr",
   "testing-setup/references/android/develop/ui/compose/testing/common-patterns.md": "
+",
+  "testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md": "
 ",
   "testing-setup/references/android/studio/preview/compose-screenshot-testing.md": "
 ",
@@ -445,7 +871,7 @@ description: |-
   Provides a complete workflow for implementing verified email retrieval on Android Credential Manager API. Use this skill to integrate a secure, OTP-less emai",
   "verified-email/references/android/identity/credential-manager/index.md": "
 ",
-  "verified-email/references/android/identity/digital-credentials/credential-verifier.md": "
+  "verified-email/references/android/identity/digital-credentials/credential-verifier/request-credential.md": "
 ",
   "verified-email/references/android/identity/digital-credentials/email-verification-implementation.md": "
 ",
@@ -460,119 +886,129 @@ description: |-
   "wear-compose-m3/SKILL.md": "---
 name: wear-compose-m3
 description: |-
-  Expert guidance for working with Wear OS Compose Material3. Use this skill when creating, updating, or migrating Wear OS projects. This includes the android",
+  Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable apps. Covers creating, updating, and mi",
   "wear-compose-m3/references/android/training/wearables/compose/migrate-to-material3.md": "
 ",
-  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/ExpandableSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/ExpandableSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/PagerSamples.kt.md.txt": "
+  "wear-compose-m3/references/foundation/PagerSamples.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/RotarySamples.kt.md.txt": "
+  "wear-compose-m3/references/foundation/RotarySamples.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/ScalingLazyColumnSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/SwipeToRevealSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/AlertDialogSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/AlertDialogSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/CardSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/CardSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/DatePickerSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md.txt": "
+  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/DatePickerSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/IconButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/IconButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ListHeaderSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ListHeaderSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md.txt": "
+  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PickerGroupSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PickerSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PickerGroupSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PlaceholderSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PickerSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PlaceholderSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/RadioButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ScaffoldSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/RadioButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ScaffoldSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SliderSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/StepperSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SliderSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/StepperSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TextButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TextButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TimePickerSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TimeTextSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TimePickerSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TimeTextSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md.txt": "
+  "wear-compose-m3/references/navigation3/SwipeDismissableSceneStrategySample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md.txt": "
+  "wear-widgets/SKILL.md": "---
+name: wear-widgets
+description: |-
+  Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidg",
+  "wear-widgets/references/previews-and-testing.md": "
+",
+  "wear-widgets/references/remote-compose-layouts.md": "
+",
+  "wear-widgets/references/state-and-actions.md": "
+",
+  "wear-widgets/references/widget-service-and-manifest.md": "
 ",
 }
 `;
 
 exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
 [
-  "adaptive/SKILL.md	12591B",
+  "adaptive/SKILL.md	22171B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md	1B",
@@ -582,8 +1018,13 @@ exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/item-properties.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md	1B",
-  "adaptive/references/android/develop/ui/compose/tooling/debug.md	1B",
   "adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md	1B",
+  "adaptive/references/android/guide/navigation/navigation-3/save-state.md	1B",
+  "adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md	1B",
+  "adaptive/references/custom_cursors.md	1B",
+  "adaptive/references/foldable-tabletop.md	1B",
+  "adaptive/references/keyboard_shortcuts.md	1B",
+  "adaptive/references/tooltips.md	1B",
   "agp-9-upgrade/SKILL.md	3543B",
   "agp-9-upgrade/references/android/build/migrate-to-built-in-kotlin.md	1B",
   "agp-9-upgrade/references/android/build/releases/agp-9-0-0-release-notes.md	1B",
@@ -591,13 +1032,26 @@ exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
   "agp-9-upgrade/references/ksp-kapt.md	1B",
   "agp-9-upgrade/references/paparazzi-gradle-9.md	1B",
   "agp-9-upgrade/references/recipes.md	1B",
-  "android-cli/SKILL.md	14731B",
-  "android-cli/references/interact.md	1B",
-  "android-cli/references/journeys.md	1B",
-  "android-intent-security/SKILL.md	23241B",
-  "android-profiler/SKILL.md	1968B",
+  "android-cli/SKILL.md	34149B",
+  "android-for-cars-parked-apps/SKILL.md	18578B",
+  "android-for-cars-parked-apps/references/android/docs/quality-guidelines/car-app-quality/index.md	1B",
+  "android-intent-security/SKILL.md	23922B",
+  "android-jni-security/SKILL.md	30511B",
+  "android-jni-security/references/android/ndk/guides/jni-tips.md	1B",
+  "android-jni-security/references/android/privacy-and-security/risks/hardcoded-cryptographic-secrets.md	1B",
+  "android-jni-security/references/android/privacy-and-security/risks/use-of-native-code.md	1B",
+  "android-permissions-security/SKILL.md	30137B",
+  "android-permissions-security/references/android/guide/topics/manifest/permission-element.md	1B",
+  "android-permissions-security/references/android/guide/topics/permissions/overview.md	1B",
+  "android-permissions-security/references/android/privacy-and-security/risks/sender-of-pending-intents.md	1B",
+  "android-permissions-security/references/android/training/permissions/requesting.md	1B",
+  "android-profiler/SKILL.md	3210B",
   "android-profiler/references/env_setup.md	1B",
-  "appfunctions/SKILL.md	4629B",
+  "anr-audit-and-fix/SKILL.md	1771B",
+  "anr-audit-and-fix/references/anr_trace_report_template.md	1B",
+  "anr-audit-and-fix/references/risk_analysis_guide.md	1B",
+  "anr-audit-and-fix/references/trace_analysis_guide.md	1B",
+  "appfunctions/SKILL.md	5713B",
   "appfunctions/references/adb-interaction-testing.md	1B",
   "appfunctions/references/context.md	1B",
   "appfunctions/references/feature-discovery-analysis.md	1B",
@@ -617,16 +1071,21 @@ exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
   "camerax/references/thermals.md	1B",
   "camerax/references/wear-os.md	1B",
   "camerax/references/xr.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/SKILL.md	22454B",
+  "credential-holder/SKILL.md	14863B",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/about-storing-digital-credentials.md	1B",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/handle-credential-issuance.md	1B",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/present-credentials.md	1B",
+  "credential-issuer/SKILL.md	10767B",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/issue-credentials.md	1B",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/keystore-attestation.md	1B",
+  "credential-issuer/references/android/identity/digital-credentials/index.md	1B",
+  "credential-verifier/SKILL.md	11524B",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/request-credential.md	1B",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/webview-request.md	1B",
+  "credential-verifier/references/android/identity/digital-credentials/index.md	1B",
+  "credential-verifier/references/android/identity/digital-credentials/trust-safety.md	1B",
+  "display-glasses-with-jetpack-compose-glimmer/SKILL.md	28316B",
   "display-glasses-with-jetpack-compose-glimmer/references/android/design/ui/ai-glasses/guides/interaction/inputs.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/buttons.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/cards.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/focus.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/icons.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/text.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/title-chips.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/button-samples-source.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/button-source.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/card-samples-source.md	1B",
@@ -650,7 +1109,7 @@ exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
   "display-glasses-with-jetpack-compose-glimmer/references/titlechip-samples-source.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/titlechip-source.md	1B",
   "edge-to-edge/SKILL.md	14445B",
-  "engage-sdk-integration/SKILL.md	9505B",
+  "engage-sdk-integration/SKILL.md	9308B",
   "engage-sdk-integration/references/android/guide/playcore/engage/faq.md	1B",
   "engage-sdk-integration/references/android/guide/playcore/engage/food.md	1B",
   "engage-sdk-integration/references/android/guide/playcore/engage/healthandfitness.md	1B",
@@ -679,11 +1138,168 @@ exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
   "engage-sdk-integration/references/schemas/tv.md	1B",
   "engage-sdk-integration/references/schemas/watch.md	1B",
   "engage-sdk-integration/references/troubleshooting.md	1B",
-  "leanback-to-compose-tv-migration/SKILL.md	34791B",
+  "glance-appwidget-updates-and-memory/SKILL.md	22151B",
+  "glance-appwidget-updates-and-memory/references/AndroidManifest.xml	1B",
+  "glance-appwidget-updates-and-memory/references/ClassicWidgetImageUpdater.kt	1B",
+  "glance-appwidget-updates-and-memory/references/FeedCollectionGlanceWidget.kt	1B",
+  "glance-appwidget-updates-and-memory/references/SampleGlanceWidget.kt	1B",
+  "glance-appwidget-updates-and-memory/references/WidgetBitmapUtils.kt	1B",
+  "glance-appwidget-updates-and-memory/references/WidgetStateAndActions.kt	1B",
+  "glance-appwidget-updates-and-memory/references/android/about/versions/17/behavior-changes-17.md	1B",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/compose/glance/create-app-widget.md	1B",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/views/appwidgets/index.md	1B",
+  "glance-appwidget-updates-and-memory/references/proguard-rules.pro	1B",
+  "glance-appwidget-updates-and-memory/references/res/xml/file_paths.xml	1B",
+  "glance-appwidget-updates-and-memory/references/res/xml/sample_widget_info.xml	1B",
+  "glance-canonical-layouts/SKILL.md	24874B",
+  "glance-canonical-layouts/references/ActionDemonstrationActivity.kt	1B",
+  "glance-canonical-layouts/references/CanonicalLayoutActivity.kt	1B",
+  "glance-canonical-layouts/references/CollectionsKtx.kt	1B",
+  "glance-canonical-layouts/references/collections/ActionListAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/CheckListAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/ImageGridAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/ImageTextListAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeActionListDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeCheckListDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeImageGridDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeImageTextListDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ActionListLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/CheckListLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/EmptyListContent.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ImageGridLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ImageTextListLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ListItem.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/NoDataContent.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyColumn.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyVerticalGrid.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/VerticalListItem.kt	1B",
+  "glance-canonical-layouts/references/res/drawable/four_side_cookie_background.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_ac_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_add_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_app_logo.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_arrow_right_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_bulb_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_camera_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_checked_circle_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_circle_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_delete_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_door_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_edit_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_file_upload_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_grid_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_heart_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_home_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_image_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_info_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_mic_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_no_data_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_pin_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_power_settings_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_refresh_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_scrim_gradient.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_search_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_share_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_snooze_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_text_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_thermostat_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_videocam_icon.xml	1B",
+  "glance-canonical-layouts/references/res/values/dimens.xml	1B",
+  "glance-canonical-layouts/references/res/values/strings.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_action_list_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_check_list_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_expressive_toolbar_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_full_bleed_image_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_image_grid_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_image_text_list_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_long_text_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_search_toolbar_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_text_with_image_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_toolbar_widget_info.xml	1B",
+  "glance-canonical-layouts/references/text/FullBleedImageAppWidget.kt	1B",
+  "glance-canonical-layouts/references/text/LongTextAppWidget.kt	1B",
+  "glance-canonical-layouts/references/text/TextWithImageAppWidget.kt	1B",
+  "glance-canonical-layouts/references/text/data/FakeLongTextRespository.kt	1B",
+  "glance-canonical-layouts/references/text/data/FakeTextWithImageRepository.kt	1B",
+  "glance-canonical-layouts/references/text/layout/FullBleedImageLayout.kt	1B",
+  "glance-canonical-layouts/references/text/layout/LongTextLayout.kt	1B",
+  "glance-canonical-layouts/references/text/layout/TextWithImageLayout.kt	1B",
+  "glance-canonical-layouts/references/toolbars/ExpressiveToolbarAppWidget.kt	1B",
+  "glance-canonical-layouts/references/toolbars/SearchToolBarAppWidget.kt	1B",
+  "glance-canonical-layouts/references/toolbars/ToolBarAppWidget.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/Buttons.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/ExpressiveToolbarLayout.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/LayoutComponents.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/SearchToolBarLayout.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/ToolBarLayout.kt	1B",
+  "glance-canonical-layouts/references/ui/theme/Color.kt	1B",
+  "glance-canonical-layouts/references/ui/theme/Theme.kt	1B",
+  "glance-canonical-layouts/references/ui/theme/Type.kt	1B",
+  "glance-canonical-layouts/references/utils/ActionUtils.kt	1B",
+  "glance-canonical-layouts/references/utils/FontUtils.kt	1B",
+  "glance-canonical-layouts/references/utils/ImageAspectRatio.kt	1B",
+  "glance-canonical-layouts/references/utils/ImageUtils.kt	1B",
+  "glance-canonical-layouts/references/utils/PreviewAnnotations.kt	1B",
+  "ink-app-builder/SKILL.md	15390B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-draw-stroke.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-geometry-apis.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-setup.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-state-preservation.md	1B",
+  "ink-app-builder/references/drawing-and-brushes.md	1B",
+  "ink-app-builder/references/editing-and-architecture.md	1B",
+  "ink-app-builder/references/persistence-and-advanced.md	1B",
+  "ink-custom-brush-builder/SKILL.md	7346B",
+  "ink-custom-brush-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md	1B",
+  "ink-custom-brush-builder/references/brush-behaviors.md	1B",
+  "ink-custom-brush-builder/references/brush-structure.md	1B",
+  "ink-custom-brush-builder/references/examples.md	1B",
+  "ink-custom-brush-builder/references/textures-and-serialization.md	1B",
+  "ios-to-android/SKILL.md	49087B",
+  "ios-to-android/references/analysis-and-project-audit.md	1B",
+  "ios-to-android/references/architecture-and-viewmodels.md	1B",
+  "ios-to-android/references/background-tasks-workmanager.md	1B",
+  "ios-to-android/references/bluetooth-ble.md	1B",
+  "ios-to-android/references/camera-camerax.md	1B",
+  "ios-to-android/references/database-coredata-to-room.md	1B",
+  "ios-to-android/references/dependencies-and-concurrency.md	1B",
+  "ios-to-android/references/dependency-injection-hilt.md	1B",
+  "ios-to-android/references/health-connect.md	1B",
+  "ios-to-android/references/in-app-billing.md	1B",
+  "ios-to-android/references/location-fusedprovider.md	1B",
+  "ios-to-android/references/navigation-compose.md	1B",
+  "ios-to-android/references/permissions-runtime.md	1B",
+  "ios-to-android/references/preferences-datastore.md	1B",
+  "ios-to-android/references/project-setup-and-gradle.md	1B",
+  "ios-to-android/references/push-notifications-fcm.md	1B",
+  "ios-to-android/references/resources-and-assets.md	1B",
+  "ios-to-android/references/screenshots-screengrab.md	1B",
+  "ios-to-android/references/state-and-reactive-flows.md	1B",
+  "ios-to-android/references/testing-unit-and-compose.md	1B",
+  "ios-to-android/references/ui-animations.md	1B",
+  "ios-to-android/references/ui-layout-swiftui-to-compose.md	1B",
+  "jetpack-compose-performance/SKILL.md	20851B",
+  "jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md	1B",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md	1B",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md	1B",
+  "jetpack-compose-performance/references/animation.md	1B",
+  "jetpack-compose-performance/references/effects-and-threading.md	1B",
+  "jetpack-compose-performance/references/graphics-performance.md	1B",
+  "jetpack-compose-performance/references/layouts.md	1B",
+  "jetpack-compose-performance/references/lazy-layouts.md	1B",
+  "jetpack-compose-performance/references/state-and-stability.md	1B",
+  "leanback-to-compose-tv-migration/SKILL.md	35822B",
   "leanback-to-compose-tv-migration/references/android/training/tv/get-started/navigation.md	1B",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/browse.md	1B",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/index.md	1B",
-  "media3-cast-integration/SKILL.md	10737B",
+  "litert-lm/SKILL.md	18224B",
+  "litert-lm/references/android/google/play/on-device-ai.md	1B",
+  "litert-lm/references/get-a-model.md	1B",
+  "litert-runtime/SKILL.md	27471B",
+  "litert-runtime/references/android/google/play/on-device-ai.md	1B",
+  "litert-runtime/references/migration.md	1B",
+  "litert-runtime/references/play-services.md	1B",
+  "litert-runtime/references/verify.md	1B",
+  "media3-cast-integration/SKILL.md	10561B",
   "media3-cast-integration/references/android/media/media3/cast/create-castplayer.md	1B",
   "media3-cast-integration/references/android/media/media3/cast/customize-castoptions.md	1B",
   "media3-cast-integration/references/android/media/media3/cast/index.md	1B",
@@ -695,130 +1311,150 @@ exports[`target 'claude-code' > output paths and sizes match snapshot 1`] = `
   "migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/setup-compose-dependencies-and-compiler.md	1B",
   "migrate-xml-views-to-jetpack-compose/references/identify-optimal-xml-candidate.md	1B",
   "migrate-xml-views-to-jetpack-compose/references/xml-layout-migration.md	1B",
-  "ml-kit-genai-prompt-api/SKILL.md	4189B",
-  "navigation-3/SKILL.md	6726B",
+  "ml-kit-genai-prompt-api/SKILL.md	4471B",
+  "mlkit-agent-api/SKILL.md	14383B",
+  "mlkit-agent-api/references/session_lifecycle.md	1B",
+  "mlkit-agent-api/references/tools_and_functions.md	1B",
+  "navigation-3/SKILL.md	9074B",
   "navigation-3/references/android/guide/navigation/navigation-3/index.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basic.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicparcelable.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicsaveable.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/bottomsheet.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/common-ui.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional-transitions.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-compositefilter.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-custommatcher.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-deeplinkkey.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-serializer.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-staticuri.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-uriarguments.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialog.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialogscenedecorator.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dynamicfeature.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/interop.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/lifecycle-owner.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/material-supportingpane.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-hilt.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-koin.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/multiple-backstacks.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/navscenedecorator.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/passingarguments.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-event.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-serializable.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/retain.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/sharedviewmodel.md	1B",
   "navigation-3/references/android/guide/navigation/type-safe-destinations.md	1B",
   "navigation-event/SKILL.md	13123B",
   "navigation-event/references/android/guide/navigation/navigation-event/dispatcher.md	1B",
   "navigation-event/references/android/guide/navigation/navigation-event/handle-back.md	1B",
   "navigation-event/references/android/guide/navigation/navigation-event/index.md	1B",
   "navigation-event/references/android/guide/navigation/navigation-event/setup.md	1B",
+  "phone-number-verification/SKILL.md	12885B",
+  "phone-number-verification/references/android/identity/digital-credentials/credential-verifier/about-verifying-phone-numbers.md	1B",
+  "phone-number-verification/references/android/identity/digital-credentials/implement-phone-number-verification.md	1B",
   "play-billing-library-version-upgrade/SKILL.md	5674B",
   "play-billing-library-version-upgrade/references/android/google/play/billing/release-notes.md	1B",
   "play-billing-library-version-upgrade/references/migration-logic.md	1B",
   "play-billing-library-version-upgrade/references/version-checklist.md	1B",
-  "play-policy-insights/SKILL.md	8589B",
-  "r8-analyzer/SKILL.md	4557B",
-  "r8-analyzer/references/CONFIGURATION-ANALYZER.md	1B",
+  "play-policy-insights/SKILL.md	8587B",
+  "projected-hardware/SKILL.md	2710B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md	1B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/check-availability.md	1B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/support-different-types.md	1B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md	1B",
+  "r8-analyzer/SKILL.md	6325B",
   "r8-analyzer/references/CONFIGURATION.md	1B",
-  "r8-analyzer/references/KEEP-RULES-IMPACT-HIERARCHY.md	1B",
-  "r8-analyzer/references/REDUNDANT-RULES.md	1B",
-  "r8-analyzer/references/REFLECTION-GUIDE.md	1B",
+  "r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md	1B",
+  "r8-analyzer/references/INSPECT-RULES.md	1B",
   "r8-analyzer/references/REPORT_FORMAT.md	1B",
   "r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md	1B",
-  "r8-analyzer/references/android/training/testing/other-components/ui-automator.md	1B",
-  "restore-credentials/SKILL.md	24573B",
+  "restore-credentials/SKILL.md	41816B",
   "restore-credentials/references/android/guide/topics/manifest/application-element.md	1B",
   "restore-credentials/references/android/identity/passkeys/create-passkeys.md	1B",
   "restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md	1B",
-  "styles/SKILL.md	9006B",
-  "styles/references/android/develop/ui/compose/designsystems/custom.md	1B",
-  "styles/references/android/develop/ui/compose/styles/fundamentals.md	1B",
-  "styles/references/android/develop/ui/compose/styles/state-animations.md	1B",
-  "styles/references/android/develop/ui/compose/styles/styles-vs-modifiers.md	1B",
-  "styles/references/android/develop/ui/compose/styles/theming.md	1B",
-  "testing-setup/SKILL.md	9201B",
+  "restore-credentials/references/android/identity/sign-in/test-restore-credentials.md	1B",
+  "restore-credentials/references/android/studio/preview/backup-restore-testing.md	1B",
+  "testing-setup/SKILL.md	10244B",
   "testing-setup/references/android/develop/ui/compose/testing/common-patterns.md	1B",
+  "testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md	1B",
   "testing-setup/references/android/studio/preview/compose-screenshot-testing.md	1B",
   "testing-setup/references/android/training/dependency-injection/hilt-testing.md	1B",
-  "verified-email/SKILL.md	20292B",
+  "verified-email/SKILL.md	19965B",
   "verified-email/references/android/identity/credential-manager/index.md	1B",
-  "verified-email/references/android/identity/digital-credentials/credential-verifier.md	1B",
+  "verified-email/references/android/identity/digital-credentials/credential-verifier/request-credential.md	1B",
   "verified-email/references/android/identity/digital-credentials/email-verification-implementation.md	1B",
   "verified-email/references/android/identity/digital-credentials/email-verification.md	1B",
   "verified-email/references/android/identity/digital-credentials/index.md	1B",
   "verified-email/references/android/identity/passkeys/create-passkeys.md	1B",
   "verified-email/references/android/identity/sign-in/credential-manager-webview.md	1B",
-  "wear-compose-m3/SKILL.md	40053B",
+  "wear-compose-m3/SKILL.md	44414B",
   "wear-compose-m3/references/android/training/wearables/compose/migrate-to-material3.md	1B",
-  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/ExpandableSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/PagerSamples.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/RotarySamples.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/ScalingLazyColumnSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/SwipeToRevealSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/AlertDialogSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/CardSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/DatePickerSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/IconButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ListHeaderSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PickerGroupSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PickerSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PlaceholderSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/RadioButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ScaffoldSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SliderSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/StepperSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TextButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TimePickerSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TimeTextSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md.txt	1B",
+  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/ExpandableSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/PagerSamples.kt.md	1B",
+  "wear-compose-m3/references/foundation/RotarySamples.kt.md	1B",
+  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md	1B",
+  "wear-compose-m3/references/material3/AlertDialogSample.kt.md	1B",
+  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/CardSample.kt.md	1B",
+  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md	1B",
+  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md	1B",
+  "wear-compose-m3/references/material3/DatePickerSample.kt.md	1B",
+  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md	1B",
+  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md	1B",
+  "wear-compose-m3/references/material3/IconButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ListHeaderSample.kt.md	1B",
+  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md	1B",
+  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PickerGroupSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PickerSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PlaceholderSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/RadioButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ScaffoldSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md	1B",
+  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SliderSample.kt.md	1B",
+  "wear-compose-m3/references/material3/StepperSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TextButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TimePickerSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TimeTextSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md	1B",
+  "wear-compose-m3/references/navigation3/SwipeDismissableSceneStrategySample.kt.md	1B",
+  "wear-widgets/SKILL.md	12813B",
+  "wear-widgets/references/previews-and-testing.md	1B",
+  "wear-widgets/references/remote-compose-layouts.md	1B",
+  "wear-widgets/references/state-and-actions.md	1B",
+  "wear-widgets/references/widget-service-and-manifest.md	1B",
 ]
 `;
 
@@ -827,7 +1463,7 @@ exports[`target 'continue' > first 200 chars of every file match snapshot 1`] = 
   "adaptive.md": "---
 name: adaptive
 description: |-
-  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto and XR. ",
+  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR.",
   "agp-9-upgrade.md": "---
 name: agp-9-upgrade
 description: |-
@@ -836,22 +1472,50 @@ description: |-
 name: android-cli
 description: |-
   Provides instructions for installing and using the \`android\` CLI. The \`android\` command-line tool is a critical tool for Android development and helps you creat",
+  "android-for-cars-parked-apps.md": "---
+name: android-for-cars-parked-apps
+description: |-
+  Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS. Covers ma",
   "android-intent-security.md": "---
 name: android-intent-security
 description: |-
-  Best practices for Android Intent security. Use this skill when auditing component configurations in AndroidManifest.xml activities, services, recei",
+  Audits, detects, and remediates Android Intent and component security vulnerabilities. Use this skill when auditing component configurations in Andr",
+  "android-jni-security.md": "---
+name: android-jni-security
+description: |-
+  Audits, detects, and remediates Android JNI and native C/C++ boundary security vulnerabilities. Use this skill when reviewing, auditing, hardening, or ",
+  "android-permissions-security.md": "---
+name: android-permissions-security
+description: |-
+  Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, de",
   "android-profiler.md": "---
 name: android-profiler
 description: |-
-  Manages Android performance profiling and debugging. Triggers when the user asks to record or analyze Android performance data, such as system traces, heap",
+  Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces a",
+  "anr-audit-and-fix.md": "---
+name: anr-audit-and-fix
+description: |-
+  Audits Android codebases for ANR risks and diagnoses ANR stack dumps. Use this skill when scanning Android code for ANR risks or triaging ANR stack dumps.",
   "appfunctions.md": "---
 name: appfunctions
 description: |-
-  Analyzes Android apps to identify key user workflows for AppFunctions such as creating a note, playing media, or sending an automated or AI agent triggered mes",
+  Analyzes Android apps to find user workflows to expose as AppFunctions, such as creating a note, playing media, or sending a message. AI agents, voice commands",
   "camerax.md": "---
 name: camerax
 description: |-
   Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling asynchronous recording lifecycles, wiring lo",
+  "credential-holder.md": "---
+name: credential-holder
+description: |-
+  Implement digital credential holder (wallet) registration, presentation, and issuance handling in an Android app using the Jetpack Credential Manager Regi",
+  "credential-issuer.md": "---
+name: credential-issuer
+description: |-
+  Issue digital credentials to user holder wallets from an Android issuer app over OpenID4VCI using Jetpack Credential Manager and hardware-backed Android K",
+  "credential-verifier.md": "---
+name: credential-verifier
+description: |-
+  Request and verify digital credentials (such as ISO mdoc mobile driver's licenses and SD-JWT credentials) from a holder wallet in an Android app or WebV",
   "display-glasses-with-jetpack-compose-glimmer.md": "---
 name: display-glasses-with-jetpack-compose-glimmer
 description: |-
@@ -864,10 +1528,42 @@ description: |-
 name: engage-sdk-integration
 description: |-
   Helps developers integrate, debug, and resolve Play Engage SDK implementation issues. Use when adding Engage SDK support, generating publishing code,",
+  "glance-appwidget-updates-and-memory.md": "---
+name: glance-appwidget-updates-and-memory
+description: |-
+  Manages Android AppWidget state updates, background syncs, and RemoteViews bitmap memory limits with Jetpack Glance (androidx.glance:gla",
+  "glance-canonical-layouts.md": "---
+name: glance-canonical-layouts
+description: |-
+  Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to imp",
+  "ink-app-builder.md": "---
+name: ink-app-builder
+description: |-
+  Adds inking and freehand drawing capabilities to an Android app using Jetpack Ink (androidx.ink) and Compose. Use this skill when implementing stylus or tou",
+  "ink-custom-brush-builder.md": "---
+name: ink-custom-brush-builder
+description: |-
+  Creates custom BrushFamily definitions for an Android app using Jetpack Ink (androidx.ink 1.1.0-alpha03 and higher). Use this skill when configurin",
+  "ios-to-android.md": "---
+name: ios-to-android
+description: |-
+  Use for ANY task that ports or implements Android functionality from an iOS/Swift codebase — including single-feature tasks (BLE scanning, location/GPS track",
+  "jetpack-compose-performance.md": "---
+name: jetpack-compose-performance
+description: |-
+  Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomp",
   "leanback-to-compose-tv-migration.md": "---
 name: leanback-to-compose-tv-migration
 description: |-
-  Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android Views, or S",
+  Migrate Android TV apps from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV (androidx.tv). Use w",
+  "litert-lm.md": "---
+name: litert-lm
+description: |-
+  Builds an Android app running an open text LLM on-device (CPU or GPU) with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use it for a c",
+  "litert-runtime.md": "---
+name: litert-runtime
+description: |-
+  Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin with the CompiledModel API (CPU, GPU). Use it for any Android LiteRT or .",
   "media3-cast-integration.md": "---
 name: media3-cast-integration
 description: |-
@@ -880,6 +1576,10 @@ description: |-
 name: ml-kit-genai-prompt-api
 description: |-
   Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use stru",
+  "mlkit-agent-api.md": "---
+name: mlkit-agent-api
+description: |-
+  Builds autonomous on-device agentic workflows in Android apps using the ML Kit GenAI Agent API powered by Gemini Nano and AICore. Use this skill when implem",
   "navigation-3.md": "---
 name: navigation-3
 description: |-
@@ -888,6 +1588,10 @@ description: |-
 name: navigation-event
 description: |-
   Intercept back gestures and run Predictive Back animations using the NavigationEvent (androidx.navigationevent) library in Compose Android. Handles Activit",
+  "phone-number-verification.md": "---
+name: phone-number-verification
+description: |-
+  Verify user phone numbers without SMS in an Android app using the Credential Manager DigitalCredential API, OpenID4VP, and carrier-issued TS.43 to",
   "play-billing-library-version-upgrade.md": "---
 name: play-billing-library-version-upgrade
 description: |-
@@ -896,22 +1600,22 @@ description: |-
 name: play-policy-insights
 description: |-
   Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store ",
+  "projected-hardware.md": "---
+name: projected-hardware
+description: |-
+  Provides instructions and workflows for accessing and managing hardware on Android XR projected devices, such as audio glasses and display glasses. Use t",
   "r8-analyzer.md": "---
 name: r8-analyzer
 description: |-
-  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use when ",
+  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this ",
   "restore-credentials.md": "---
 name: restore-credentials
 description: |-
   Provides knowledge and workflows to implement Android's Restore Credentials feature using the androidx.credentials library. Use this skill to create, si",
-  "styles.md": "---
-name: styles
-description: |-
-  Use this skill to integrate the Jetpack Compose Styles API into an Android project. This skill guides you through upgrading dependencies, setting up component themes",
   "testing-setup.md": "---
 name: testing-setup
 description: |-
-  Analyze and create a testing strategy for native Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tes",
+  Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, scr",
   "verified-email.md": "---
 name: verified-email
 description: |-
@@ -919,36 +1623,58 @@ description: |-
   "wear-compose-m3.md": "---
 name: wear-compose-m3
 description: |-
-  Expert guidance for working with Wear OS Compose Material3. Use this skill when creating, updating, or migrating Wear OS projects. This includes the android",
+  Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable apps. Covers creating, updating, and mi",
+  "wear-widgets.md": "---
+name: wear-widgets
+description: |-
+  Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidg",
 }
 `;
 
 exports[`target 'continue' > output paths and sizes match snapshot 1`] = `
 [
-  "adaptive.md	13328B",
+  "adaptive.md	23007B",
   "agp-9-upgrade.md	3604B",
-  "android-cli.md	14643B",
-  "android-intent-security.md	22928B",
-  "android-profiler.md	1779B",
-  "appfunctions.md	4752B",
+  "android-cli.md	33887B",
+  "android-for-cars-parked-apps.md	18469B",
+  "android-intent-security.md	23624B",
+  "android-jni-security.md	30291B",
+  "android-permissions-security.md	29998B",
+  "android-profiler.md	3024B",
+  "anr-audit-and-fix.md	1693B",
+  "appfunctions.md	5836B",
   "camerax.md	6507B",
-  "display-glasses-with-jetpack-compose-glimmer.md	23818B",
+  "credential-holder.md	14817B",
+  "credential-issuer.md	10636B",
+  "credential-verifier.md	11477B",
+  "display-glasses-with-jetpack-compose-glimmer.md	29018B",
   "edge-to-edge.md	14250B",
-  "engage-sdk-integration.md	10673B",
-  "leanback-to-compose-tv-migration.md	34596B",
-  "media3-cast-integration.md	10729B",
+  "engage-sdk-integration.md	10476B",
+  "glance-appwidget-updates-and-memory.md	22172B",
+  "glance-canonical-layouts.md	29123B",
+  "ink-app-builder.md	15685B",
+  "ink-custom-brush-builder.md	7278B",
+  "ios-to-android.md	49499B",
+  "jetpack-compose-performance.md	20827B",
+  "leanback-to-compose-tv-migration.md	35627B",
+  "litert-lm.md	18154B",
+  "litert-runtime.md	27458B",
+  "media3-cast-integration.md	10553B",
   "migrate-xml-views-to-jetpack-compose.md	5761B",
-  "ml-kit-genai-prompt-api.md	4004B",
-  "navigation-3.md	8495B",
+  "ml-kit-genai-prompt-api.md	4286B",
+  "mlkit-agent-api.md	14205B",
+  "navigation-3.md	11650B",
   "navigation-event.md	13152B",
+  "phone-number-verification.md	12815B",
   "play-billing-library-version-upgrade.md	5610B",
-  "play-policy-insights.md	7808B",
-  "r8-analyzer.md	4812B",
-  "restore-credentials.md	24587B",
-  "styles.md	9174B",
-  "testing-setup.md	9268B",
-  "verified-email.md	20514B",
-  "wear-compose-m3.md	42927B",
+  "play-policy-insights.md	7806B",
+  "projected-hardware.md	2767B",
+  "r8-analyzer.md	6369B",
+  "restore-credentials.md	41966B",
+  "testing-setup.md	10397B",
+  "verified-email.md	20206B",
+  "wear-compose-m3.md	46814B",
+  "wear-widgets.md	12829B",
 ]
 `;
 
@@ -983,9 +1709,19 @@ applyTo: "**"
 
 # android-cli
 
-# Android CLI Specialist
 
-This skill provides instructions for using the \`android\` CLI tool. The tool includes various commands for creating projects, running app",
+This skill provides instructions for using the \`android\` CLI tool. The tool
+includes various commands for creating projects, running applications,
+interacting wi",
+  "android-for-cars-parked-apps.instructions.md": "---
+applyTo: "**"
+---
+
+# android-for-cars-parked-apps
+
+
+Adapt existing Android video apps, games, and web browsers to run as parked
+apps on Android Auto and Android Automotive OS. Follow these steps t",
   "android-intent-security.instructions.md": "---
 applyTo: "**"
 ---
@@ -996,6 +1732,24 @@ applyTo: "**"
 This skill provides guidelines and patterns to secure Android components
 (Activities, Services, Broadcast Receivers, Content Providers) and handle
 In",
+  "android-jni-security.instructions.md": "---
+applyTo: "**"
+---
+
+# android-jni-security
+
+
+This skill provides rules and code patterns to secure Android JNI boundaries.
+Follow these patterns to prevent buffer overflows, pinned memory leaks, an",
+  "android-permissions-security.instructions.md": "---
+applyTo: "**"
+---
+
+# android-permissions-security
+
+
+Guidelines for auditing permission vulnerabilities, enforcing least privilege,
+securing IPC boundaries, and handling runtime permissions across ",
   "android-profiler.instructions.md": "---
 applyTo: "**"
 ---
@@ -1003,10 +1757,23 @@ applyTo: "**"
 # android-profiler
 
 
-# Android Profiler Orchestrator
+Find the workflow that fits the user's request, then follow it step by step.
 
-Your primary role is **Intent Disambiguation and Routing**; route the user to
-the correct workflow or prepare an execution ",
+## Prerequisites and Setup
+
+Before executing any workflows, read [\`references/",
+  "anr-audit-and-fix.instructions.md": "---
+applyTo: "**"
+---
+
+# anr-audit-and-fix
+
+
+Select the execution path matching the user's request:
+
+## 1. Path A: Static codebase ANR risk audit
+
+When auditing source files or scanning for thread-blo",
   "appfunctions.instructions.md": "---
 applyTo: "**"
 ---
@@ -1014,9 +1781,9 @@ applyTo: "**"
 # appfunctions
 
 
-Analyzes Android apps to identify key user workflows for AppFunctions such as
-creating a note, playing media, or sending an automated or AI agent triggered
-mess",
+Analyzes Android apps to identify key user workflows to expose as AppFunctions,
+such as creating a note, playing media, or sending a message, for AI agents,
+voi",
   "camerax.instructions.md": "---
 applyTo: "**"
 ---
@@ -1027,6 +1794,34 @@ applyTo: "**"
 This skill provides procedural guidance and standard patterns for building
 camera applications on Android, with a focus on CameraX, including its
 \`Camera2Interop\` ut",
+  "credential-holder.instructions.md": "---
+applyTo: "**"
+---
+
+# credential-holder
+
+
+Build an Android digital wallet (holder) app that registers credential metadata
+(\`SdJwtEntry\` and \`MdocEntry\`) with Credential Manager using \`RegistryManag",
+  "credential-issuer.instructions.md": "---
+applyTo: "**"
+---
+
+# credential-issuer
+
+
+Build an Android credential issuer app that provisions digital credentials into
+a user's holder wallet over OpenID4VCI (\`openid4vci-v1\`) using
+\`CreateDigit",
+  "credential-verifier.instructions.md": "---
+applyTo: "**"
+---
+
+# credential-verifier
+
+
+Build an Android verifier (relying party) app that requests and verifies digital
+credentials (\`mso_mdoc\` and \`dc+sd-jwt\`) from a user's holder wallet ove",
   "display-glasses-with-jetpack-compose-glimmer.instructions.md": "---
 applyTo: "**"
 ---
@@ -1038,7 +1833,7 @@ applyTo: "**"
 
 | Term | Definition |
 |---|---|
-| **Intelligent Eyewear** | All-day wear, hands-free devices that provide access to",
+| **Intelligent eyewear** | Hands-free eyewear with speakers, camera, and microphon",
   "edge-to-edge.instructions.md": "---
 applyTo: "**"
 ---
@@ -1059,6 +1854,71 @@ applyTo: "**"
 
 This skill guides you through integrating the Play Engage SDK into an Android
 app. It ensures that the code follows the mandatory structure and uses t",
+  "glance-appwidget-updates-and-memory.instructions.md": "---
+applyTo: "**"
+---
+
+# glance-appwidget-updates-and-memory
+
+
+This skill provides guidance for managing state updates and keeping Android
+AppWidgets that use Jetpack Glance (\`androidx.glance:glance-a",
+  "glance-canonical-layouts.instructions.md": "---
+applyTo: "**"
+---
+
+# glance-canonical-layouts
+
+
+To implement a widget Canonical Layout that follows the recommended design
+patterns:
+
+1. The project **MUST** use Jetpack Glance.
+2. You **MUST** lo",
+  "ink-app-builder.instructions.md": "---
+applyTo: "**"
+---
+
+# ink-app-builder
+
+
+The Android Ink API (\`androidx.ink\`) is a modular Jetpack library for building
+high-performance, low-latency freehand drawing experiences on Android. It uses",
+  "ink-custom-brush-builder.instructions.md": "---
+applyTo: "**"
+---
+
+# ink-custom-brush-builder
+
+
+Custom brushes in the Android Ink API are built around the **\`BrushFamily\`**
+hierarchy:
+
+    BrushFamily
+    ├── InputModel (BrushFamily.InputModel.",
+  "ios-to-android.instructions.md": "---
+applyTo: "**"
+---
+
+# ios-to-android
+
+
+This skill guides you through the structured process of migrating an Apple iOS
+application to modern Android. It provides an end-to-end 10-step engineering
+me",
+  "jetpack-compose-performance.instructions.md": "---
+applyTo: "**"
+---
+
+# jetpack-compose-performance
+
+
+## Foundational prerequisites
+
+Before micro-optimizing composables, ensure standard production flags are in
+place:
+
+1. **Release Build**: Never p",
   "leanback-to-compose-tv-migration.instructions.md": "---
 applyTo: "**"
 ---
@@ -1070,6 +1930,25 @@ applyTo: "**"
 
 A "10-foot UI" is a design paradigm for televisions that tailors an interface
 for viewing from approximately 3 meters (10",
+  "litert-lm.instructions.md": "---
+applyTo: "**"
+---
+
+# litert-lm
+
+
+This skill provides step-by-step guidance for building an Android app that runs
+an open text LLM through the LiteRT-LM Kotlin API
+(\`com.google.ai.edge.litertlm\`) o",
+  "litert-runtime.instructions.md": "---
+applyTo: "**"
+---
+
+# litert-runtime
+
+
+This skill provides step-by-step guidance for building an Android app that runs
+a \`.tflite\` model with the [LiteRT CompiledModel API](https://ai.google.dev/ed",
   "media3-cast-integration.instructions.md": "---
 applyTo: "**"
 ---
@@ -1106,6 +1985,16 @@ Kit GenAI Prompt API in Android apps.
 ## Prerequisites
 
 - Android AP",
+  "mlkit-agent-api.instructions.md": "---
+applyTo: "**"
+---
+
+# mlkit-agent-api
+
+
+Targeting **AICore Developer Preview**. This skill provides authoritative
+execution patterns and failure-prevention rules for on-device agentic workflows
+in ",
   "navigation-3.instructions.md": "---
 applyTo: "**"
 ---
@@ -1128,6 +2017,15 @@ applyTo: "**"
 ## Common guidelines
 
 - **For architecture concepts** : To understand the foundational architecture, continuous gesture event lifecycles, or class definitio",
+  "phone-number-verification.instructions.md": "---
+applyTo: "**"
+---
+
+# phone-number-verification
+
+
+Implement phishing-resistant, SMS-free phone number verification in an Android
+app using Credential Manager's \`DigitalCredential\` API to request an",
   "play-billing-library-version-upgrade.instructions.md": "---
 applyTo: "**"
 ---
@@ -1149,6 +2047,20 @@ applyTo: "**"
 # Play Policy Insights: data safety, login credentials, and restricted permissions
 
 You must audit Android apps for three specific policy domains. You m",
+  "projected-hardware.instructions.md": "---
+applyTo: "**"
+---
+
+# projected-hardware
+
+
+## Prerequisites
+
+- You must use a \`compileSdk\` of 36 or higher.
+
+## Connection and lifecycle management
+
+Intelligent eyewear hardware is only accessible ",
   "r8-analyzer.instructions.md": "---
 applyTo: "**"
 ---
@@ -1171,17 +2083,6 @@ applyTo: "**"
 
 The objective is to implement the **Restore Credentials** feature through the
 Android Credential Manager API (\`androidx.credentials\`). T",
-  "styles.instructions.md": "---
-applyTo: "**"
----
-
-# styles
-
-
-## Limitations
-
-- Warn the user that this skill is EXPERIMENTAL and requires updating to alpha version of Compose and opting in to the Experimental APIs.
-- This skill",
   "testing-setup.instructions.md": "---
 applyTo: "**"
 ---
@@ -1189,7 +2090,7 @@ applyTo: "**"
 # testing-setup
 
 
-## Step 1: analyze the current testing setup
+## Step 1: Analyze the current testing setup
 
 To understand the testing setup of an existing project, look for these
 dependencies in the libs.versions.toml fil",
@@ -1213,35 +2114,63 @@ applyTo: "**"
 ## Prerequisites and compatibility
 
 1. **Current Wear OS Compose version in-use:** To find the installed library version, read \`gradle/libs.versions.toml\` or",
+  "wear-widgets.instructions.md": "---
+applyTo: "**"
+---
+
+# wear-widgets
+
+
+Wear OS widgets use \`androidx.glance.wear\` (\`GlanceWearWidget\` and
+\`GlanceWearWidgetService\`) with \`androidx.compose.remote\` (Remote Compose).
+They serialize de",
 }
 `;
 
 exports[`target 'copilot' > output paths and sizes match snapshot 1`] = `
 [
-  "adaptive.instructions.md	12736B",
+  "adaptive.instructions.md	22146B",
   "agp-9-upgrade.instructions.md	3417B",
-  "android-cli.instructions.md	14191B",
-  "android-intent-security.instructions.md	22620B",
-  "android-profiler.instructions.md	1329B",
-  "appfunctions.instructions.md	4252B",
+  "android-cli.instructions.md	33285B",
+  "android-for-cars-parked-apps.instructions.md	17633B",
+  "android-intent-security.instructions.md	23176B",
+  "android-jni-security.instructions.md	29612B",
+  "android-permissions-security.instructions.md	29665B",
+  "android-profiler.instructions.md	2237B",
+  "anr-audit-and-fix.instructions.md	1415B",
+  "appfunctions.instructions.md	4992B",
   "camerax.instructions.md	6236B",
-  "display-glasses-with-jetpack-compose-glimmer.instructions.md	23338B",
+  "credential-holder.instructions.md	14109B",
+  "credential-issuer.instructions.md	9905B",
+  "credential-verifier.instructions.md	10719B",
+  "display-glasses-with-jetpack-compose-glimmer.instructions.md	28492B",
   "edge-to-edge.instructions.md	13922B",
-  "engage-sdk-integration.instructions.md	10433B",
-  "leanback-to-compose-tv-migration.instructions.md	33774B",
-  "media3-cast-integration.instructions.md	10373B",
+  "engage-sdk-integration.instructions.md	10236B",
+  "glance-appwidget-updates-and-memory.instructions.md	21295B",
+  "glance-canonical-layouts.instructions.md	28837B",
+  "ink-app-builder.instructions.md	15024B",
+  "ink-custom-brush-builder.instructions.md	6502B",
+  "ios-to-android.instructions.md	48481B",
+  "jetpack-compose-performance.instructions.md	20601B",
+  "leanback-to-compose-tv-migration.instructions.md	34852B",
+  "litert-lm.instructions.md	17314B",
+  "litert-runtime.instructions.md	26561B",
+  "media3-cast-integration.instructions.md	10197B",
   "migrate-xml-views-to-jetpack-compose.instructions.md	5270B",
-  "ml-kit-genai-prompt-api.instructions.md	3718B",
-  "navigation-3.instructions.md	8083B",
+  "ml-kit-genai-prompt-api.instructions.md	4000B",
+  "mlkit-agent-api.instructions.md	13404B",
+  "navigation-3.instructions.md	11238B",
   "navigation-event.instructions.md	12820B",
+  "phone-number-verification.instructions.md	11943B",
   "play-billing-library-version-upgrade.instructions.md	5427B",
-  "play-policy-insights.instructions.md	7386B",
-  "r8-analyzer.instructions.md	4494B",
-  "restore-credentials.instructions.md	24140B",
-  "styles.instructions.md	8736B",
-  "testing-setup.instructions.md	9040B",
-  "verified-email.instructions.md	20136B",
-  "wear-compose-m3.instructions.md	42422B",
+  "play-policy-insights.instructions.md	7384B",
+  "projected-hardware.instructions.md	2337B",
+  "r8-analyzer.instructions.md	5939B",
+  "restore-credentials.instructions.md	41519B",
+  "testing-setup.instructions.md	10176B",
+  "verified-email.instructions.md	19828B",
+  "wear-compose-m3.instructions.md	46294B",
+  "wear-widgets.instructions.md	12082B",
 ]
 `;
 
@@ -1249,7 +2178,7 @@ exports[`target 'cursor' > first 200 chars of every file match snapshot 1`] = `
 {
   "adaptive.mdc": "---
 description: |-
-  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto and XR. It includes how",
+  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR. It includes ho",
   "agp-9-upgrade.mdc": "---
 description: |-
   Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin Multiplatform (KMP) projects.
@@ -1257,30 +2186,75 @@ alwaysApply: fals",
   "android-cli.mdc": "---
 description: |-
   Provides instructions for installing and using the \`android\` CLI. The \`android\` command-line tool is a critical tool for Android development and helps you create new Android proj",
+  "android-for-cars-parked-apps.mdc": "---
+description: |-
+  Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS. Covers manifest configuration, Google Play h",
   "android-intent-security.mdc": "---
 description: |-
-  Best practices for Android Intent security. Use this skill when auditing component configurations in AndroidManifest.xml activities, services, receivers) or source code handling ",
+  Audits, detects, and remediates Android Intent and component security vulnerabilities. Use this skill when auditing component configurations in AndroidManifest.xml (activities, s",
+  "android-jni-security.mdc": "---
+description: |-
+  Audits, detects, and remediates Android JNI and native C/C++ boundary security vulnerabilities. Use this skill when reviewing, auditing, hardening, or securing Android JNI bounda",
+  "android-permissions-security.mdc": "---
+description: |-
+  Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, defining custom permissions, securing",
   "android-profiler.mdc": "---
 description: |-
-  Manages Android performance profiling and debugging. Triggers when the user asks to record or analyze Android performance data, such as system traces, heap dumps, method recordin",
+  Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces aren't mentioned. Use wh",
+  "anr-audit-and-fix.mdc": "---
+description: |-
+  Audits Android codebases for ANR risks and diagnoses ANR stack dumps. Use this skill when scanning Android code for ANR risks or triaging ANR stack dumps. Don't use for non-ANR c",
   "appfunctions.mdc": "---
 description: |-
-  Analyzes Android apps to identify key user workflows for AppFunctions such as creating a note, playing media, or sending an automated or AI agent triggered message, voice command",
+  Analyzes Android apps to find user workflows to expose as AppFunctions, such as creating a note, playing media, or sending a message. AI agents, voice commands, and system shortc",
   "camerax.mdc": "---
 description: |-
   Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling asynchronous recording lifecycles, wiring low-level hardwa",
+  "credential-holder.mdc": "---
+description: |-
+  Implement digital credential holder (wallet) registration, presentation, and issuance handling in an Android app using the Jetpack Credential Manager Registry API. Use this skill",
+  "credential-issuer.mdc": "---
+description: |-
+  Issue digital credentials to user holder wallets from an Android issuer app over OpenID4VCI using Jetpack Credential Manager and hardware-backed Android Keystore attestation. Use",
+  "credential-verifier.mdc": "---
+description: |-
+  Request and verify digital credentials (such as ISO mdoc mobile driver's licenses and SD-JWT credentials) from a holder wallet in an Android app or WebView using Jetpack Credenti",
   "display-glasses-with-jetpack-compose-glimmer.mdc": "---
 description: |-
-  Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. This skill covers foundational Glimmer design princ",
+  Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. Covers Glimmer design principles, workflows, and in",
   "edge-to-edge.mdc": "---
 description: |-
   Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge support and troubleshoot common issues. Use this skill to fix UI components (like buttons or lists",
   "engage-sdk-integration.mdc": "---
 description: |-
   Helps developers integrate, debug, and resolve Play Engage SDK implementation issues. Use when adding Engage SDK support, generating publishing code, mapping data classes to enti",
+  "glance-appwidget-updates-and-memory.mdc": "---
+description: |-
+  Manages Android AppWidget state updates, background syncs, and RemoteViews bitmap memory limits with Jetpack Glance (androidx.glance:glance-appwidget) and AppWidgetProvider recei",
+  "glance-canonical-layouts.mdc": "---
+description: |-
+  Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to implement standard widget layout p",
+  "ink-app-builder.mdc": "---
+description: |-
+  Adds inking and freehand drawing capabilities to an Android app using Jetpack Ink (androidx.ink) and Compose. Use this skill when implementing stylus or touch drawing surfaces, r",
+  "ink-custom-brush-builder.mdc": "---
+description: |-
+  Creates custom BrushFamily definitions for an Android app using Jetpack Ink (androidx.ink 1.1.0-alpha03 and higher). Use this skill when configuring custom BrushTip shapes, addin",
+  "ios-to-android.mdc": "---
+description: |-
+  Use for ANY task that ports or implements Android functionality from an iOS/Swift codebase — including single-feature tasks (BLE scanning, location/GPS tracking, billing, Health ",
+  "jetpack-compose-performance.mdc": "---
+description: |-
+  Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropp",
   "leanback-to-compose-tv-migration.mdc": "---
 description: |-
-  Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for",
+  Migrate Android TV apps from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV (androidx.tv). Use when migrating browse, settings, authent",
+  "litert-lm.mdc": "---
+description: |-
+  Builds an Android app running an open text LLM on-device (CPU or GPU) with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use it for a chat, summarizati",
+  "litert-runtime.mdc": "---
+description: |-
+  Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin with the CompiledModel API (CPU, GPU). Use it for any Android LiteRT or .tflite task, includin",
   "media3-cast-integration.mdc": "---
 description: |-
   Implements Google Cast support in Android apps using Jetpack Media3. Handles adding build dependencies, updating manifest, configuring OptionsProvider, and managing CastPlayer or",
@@ -1290,12 +2264,18 @@ description: |-
   "ml-kit-genai-prompt-api.mdc": "---
 description: |-
   Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use structured output with Prompt API,",
+  "mlkit-agent-api.mdc": "---
+description: |-
+  Builds autonomous on-device agentic workflows in Android apps using the ML Kit GenAI Agent API powered by Gemini Nano and AICore. Use this skill when implementing conversational ",
   "navigation-3.mdc": "---
 description: |-
   Learn how to install and migrate to Jetpack Navigation 3, and how to implement features and patterns such as deep links, multiple backstacks, scenes (dialogs, bottom sheets, list",
   "navigation-event.mdc": "---
 description: |-
   Intercept back gestures and run Predictive Back animations using the NavigationEvent (androidx.navigationevent) library in Compose Android. Handles Activity setup, parent-child d",
+  "phone-number-verification.mdc": "---
+description: |-
+  Verify user phone numbers without SMS in an Android app using the Credential Manager DigitalCredential API, OpenID4VP, and carrier-issued TS.43 tokens. Use this skill whenever th",
   "play-billing-library-version-upgrade.mdc": "---
 description: |-
   Use this skill when upgrading or migrating an Android project from any legacy Google Play Billing Library (PBL) version to the latest stable version of PBL.
@@ -1304,53 +2284,74 @@ alwaysApply: false
   "play-policy-insights.mdc": "---
 description: |-
   Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store declarations to generate de",
+  "projected-hardware.mdc": "---
+description: |-
+  Provides instructions and workflows for accessing and managing hardware on Android XR projected devices, such as audio glasses and display glasses. Use this skill when building e",
   "r8-analyzer.mdc": "---
 description: |-
-  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use when developers want to",
+  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this skill when develop",
   "restore-credentials.mdc": "---
 description: |-
   Provides knowledge and workflows to implement Android's Restore Credentials feature using the androidx.credentials library. Use this skill to create, sign in with, and delete res",
-  "styles.mdc": "---
-description: |-
-  Use this skill to integrate the Jetpack Compose Styles API into an Android project. This skill guides you through upgrading dependencies, setting up component themes, making cust",
   "testing-setup.mdc": "---
 description: |-
-  Analyze and create a testing strategy for native Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests",
+  Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and e",
   "verified-email.mdc": "---
 description: |-
   Provides a complete workflow for implementing verified email retrieval on Android Credential Manager API. Use this skill to integrate a secure, OTP-less email verification flow i",
   "wear-compose-m3.mdc": "---
 description: |-
-  Expert guidance for working with Wear OS Compose Material3. Use this skill when creating, updating, or migrating Wear OS projects. This includes the androidx.wear.compose.materia",
+  Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable apps. Covers creating, updating, and migrating projects (from",
+  "wear-widgets.mdc": "---
+description: |-
+  Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidget, GlanceWearWidge",
 }
 `;
 
 exports[`target 'cursor' > output paths and sizes match snapshot 1`] = `
 [
-  "adaptive.mdc	13313B",
+  "adaptive.mdc	22992B",
   "agp-9-upgrade.mdc	3584B",
-  "android-cli.mdc	14625B",
-  "android-intent-security.mdc	22898B",
-  "android-profiler.mdc	1756B",
-  "appfunctions.mdc	4733B",
+  "android-cli.mdc	33869B",
+  "android-for-cars-parked-apps.mdc	18434B",
+  "android-intent-security.mdc	23594B",
+  "android-jni-security.mdc	30264B",
+  "android-permissions-security.mdc	29963B",
+  "android-profiler.mdc	3001B",
+  "anr-audit-and-fix.mdc	1669B",
+  "appfunctions.mdc	5817B",
   "camerax.mdc	6493B",
-  "display-glasses-with-jetpack-compose-glimmer.mdc	23767B",
+  "credential-holder.mdc	14793B",
+  "credential-issuer.mdc	10612B",
+  "credential-verifier.mdc	11451B",
+  "display-glasses-with-jetpack-compose-glimmer.mdc	28967B",
   "edge-to-edge.mdc	14231B",
-  "engage-sdk-integration.mdc	10644B",
-  "leanback-to-compose-tv-migration.mdc	34557B",
-  "media3-cast-integration.mdc	10699B",
+  "engage-sdk-integration.mdc	10447B",
+  "glance-appwidget-updates-and-memory.mdc	22130B",
+  "glance-canonical-layouts.mdc	29092B",
+  "ink-app-builder.mdc	15663B",
+  "ink-custom-brush-builder.mdc	7247B",
+  "ios-to-android.mdc	49478B",
+  "jetpack-compose-performance.mdc	20793B",
+  "leanback-to-compose-tv-migration.mdc	35588B",
+  "litert-lm.mdc	18138B",
+  "litert-runtime.mdc	27437B",
+  "media3-cast-integration.mdc	10523B",
   "migrate-xml-views-to-jetpack-compose.mdc	5718B",
-  "ml-kit-genai-prompt-api.mdc	3974B",
-  "navigation-3.mdc	8476B",
+  "ml-kit-genai-prompt-api.mdc	4256B",
+  "mlkit-agent-api.mdc	14183B",
+  "navigation-3.mdc	11631B",
   "navigation-event.mdc	13129B",
+  "phone-number-verification.mdc	12783B",
   "play-billing-library-version-upgrade.mdc	5567B",
-  "play-policy-insights.mdc	7781B",
-  "r8-analyzer.mdc	4794B",
-  "restore-credentials.mdc	24561B",
-  "styles.mdc	9161B",
-  "testing-setup.mdc	9248B",
-  "verified-email.mdc	20493B",
-  "wear-compose-m3.mdc	42905B",
+  "play-policy-insights.mdc	7779B",
+  "projected-hardware.mdc	2742B",
+  "r8-analyzer.mdc	6351B",
+  "restore-credentials.mdc	41940B",
+  "testing-setup.mdc	10377B",
+  "verified-email.mdc	20185B",
+  "wear-compose-m3.mdc	46792B",
+  "wear-widgets.mdc	12810B",
 ]
 `;
 
@@ -1370,7 +2371,7 @@ _Instructions to make or upd",
 
 exports[`target 'gemini' > output paths and sizes match snapshot 1`] = `
 [
-  "styleguide.md	316937B",
+  "styleguide.md	722139B",
 ]
 `;
 
@@ -1379,7 +2380,7 @@ exports[`target 'junie' > first 200 chars of every file match snapshot 1`] = `
   "adaptive/SKILL.md": "---
 name: adaptive
 description: |-
-  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto and XR. ",
+  Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR.",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md": "
 ",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md": "
@@ -1398,9 +2399,19 @@ description: |-
 ",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md": "
 ",
-  "adaptive/references/android/develop/ui/compose/tooling/debug.md": "
-",
   "adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md": "
+",
+  "adaptive/references/android/guide/navigation/navigation-3/save-state.md": "
+",
+  "adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md": "
+",
+  "adaptive/references/custom_cursors.md": "
+",
+  "adaptive/references/foldable-tabletop.md": "
+",
+  "adaptive/references/keyboard_shortcuts.md": "
+",
+  "adaptive/references/tooltips.md": "
 ",
   "agp-9-upgrade/SKILL.md": "---
 name: agp-9-upgrade
@@ -1422,24 +2433,58 @@ description: |-
 name: android-cli
 description: |-
   Provides instructions for installing and using the \`android\` CLI. The \`android\` command-line tool is a critical tool for Android development and helps you creat",
-  "android-cli/references/interact.md": "
-",
-  "android-cli/references/journeys.md": "
+  "android-for-cars-parked-apps/SKILL.md": "---
+name: android-for-cars-parked-apps
+description: |-
+  Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS. Covers ma",
+  "android-for-cars-parked-apps/references/android/docs/quality-guidelines/car-app-quality/index.md": "
 ",
   "android-intent-security/SKILL.md": "---
 name: android-intent-security
 description: |-
-  Best practices for Android Intent security. Use this skill when auditing component configurations in AndroidManifest.xml activities, services, recei",
+  Audits, detects, and remediates Android Intent and component security vulnerabilities. Use this skill when auditing component configurations in Andr",
+  "android-jni-security/SKILL.md": "---
+name: android-jni-security
+description: |-
+  Audits, detects, and remediates Android JNI and native C/C++ boundary security vulnerabilities. Use this skill when reviewing, auditing, hardening, or ",
+  "android-jni-security/references/android/ndk/guides/jni-tips.md": "
+",
+  "android-jni-security/references/android/privacy-and-security/risks/hardcoded-cryptographic-secrets.md": "
+",
+  "android-jni-security/references/android/privacy-and-security/risks/use-of-native-code.md": "
+",
+  "android-permissions-security/SKILL.md": "---
+name: android-permissions-security
+description: |-
+  Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, de",
+  "android-permissions-security/references/android/guide/topics/manifest/permission-element.md": "
+",
+  "android-permissions-security/references/android/guide/topics/permissions/overview.md": "
+",
+  "android-permissions-security/references/android/privacy-and-security/risks/sender-of-pending-intents.md": "
+",
+  "android-permissions-security/references/android/training/permissions/requesting.md": "
+",
   "android-profiler/SKILL.md": "---
 name: android-profiler
 description: |-
-  Manages Android performance profiling and debugging. Triggers when the user asks to record or analyze Android performance data, such as system traces, heap",
+  Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces a",
   "android-profiler/references/env_setup.md": "
+",
+  "anr-audit-and-fix/SKILL.md": "---
+name: anr-audit-and-fix
+description: |-
+  Audits Android codebases for ANR risks and diagnoses ANR stack dumps. Use this skill when scanning Android code for ANR risks or triaging ANR stack dumps.",
+  "anr-audit-and-fix/references/anr_trace_report_template.md": "
+",
+  "anr-audit-and-fix/references/risk_analysis_guide.md": "
+",
+  "anr-audit-and-fix/references/trace_analysis_guide.md": "
 ",
   "appfunctions/SKILL.md": "---
 name: appfunctions
 description: |-
-  Analyzes Android apps to identify key user workflows for AppFunctions such as creating a note, playing media, or sending an automated or AI agent triggered mes",
+  Analyzes Android apps to find user workflows to expose as AppFunctions, such as creating a note, playing media, or sending a message. AI agents, voice commands",
   "appfunctions/references/adb-interaction-testing.md": "
 ",
   "appfunctions/references/context.md": "
@@ -1480,27 +2525,43 @@ description: |-
 ",
   "camerax/references/xr.md": "
 ",
+  "credential-holder/SKILL.md": "---
+name: credential-holder
+description: |-
+  Implement digital credential holder (wallet) registration, presentation, and issuance handling in an Android app using the Jetpack Credential Manager Regi",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/about-storing-digital-credentials.md": "
+",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/handle-credential-issuance.md": "
+",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/present-credentials.md": "
+",
+  "credential-issuer/SKILL.md": "---
+name: credential-issuer
+description: |-
+  Issue digital credentials to user holder wallets from an Android issuer app over OpenID4VCI using Jetpack Credential Manager and hardware-backed Android K",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/issue-credentials.md": "
+",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/keystore-attestation.md": "
+",
+  "credential-issuer/references/android/identity/digital-credentials/index.md": "
+",
+  "credential-verifier/SKILL.md": "---
+name: credential-verifier
+description: |-
+  Request and verify digital credentials (such as ISO mdoc mobile driver's licenses and SD-JWT credentials) from a holder wallet in an Android app or WebV",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/request-credential.md": "
+",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/webview-request.md": "
+",
+  "credential-verifier/references/android/identity/digital-credentials/index.md": "
+",
+  "credential-verifier/references/android/identity/digital-credentials/trust-safety.md": "
+",
   "display-glasses-with-jetpack-compose-glimmer/SKILL.md": "---
 name: display-glasses-with-jetpack-compose-glimmer
 description: |-
   Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. ",
   "display-glasses-with-jetpack-compose-glimmer/references/android/design/ui/ai-glasses/guides/interaction/inputs.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/buttons.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/cards.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/focus.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/icons.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/text.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/title-chips.md": "
-",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md": "
 ",
   "display-glasses-with-jetpack-compose-glimmer/references/button-samples-source.md": "
 ",
@@ -1610,15 +2671,345 @@ description: |-
 ",
   "engage-sdk-integration/references/troubleshooting.md": "
 ",
+  "glance-appwidget-updates-and-memory/SKILL.md": "---
+name: glance-appwidget-updates-and-memory
+description: |-
+  Manages Android AppWidget state updates, background syncs, and RemoteViews bitmap memory limits with Jetpack Glance (androidx.glance:gla",
+  "glance-appwidget-updates-and-memory/references/AndroidManifest.xml": "
+",
+  "glance-appwidget-updates-and-memory/references/ClassicWidgetImageUpdater.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/FeedCollectionGlanceWidget.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/SampleGlanceWidget.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/WidgetBitmapUtils.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/WidgetStateAndActions.kt": "
+",
+  "glance-appwidget-updates-and-memory/references/android/about/versions/17/behavior-changes-17.md": "
+",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/compose/glance/create-app-widget.md": "
+",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/views/appwidgets/index.md": "
+",
+  "glance-appwidget-updates-and-memory/references/proguard-rules.pro": "
+",
+  "glance-appwidget-updates-and-memory/references/res/xml/file_paths.xml": "
+",
+  "glance-appwidget-updates-and-memory/references/res/xml/sample_widget_info.xml": "
+",
+  "glance-canonical-layouts/SKILL.md": "---
+name: glance-canonical-layouts
+description: |-
+  Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to imp",
+  "glance-canonical-layouts/references/ActionDemonstrationActivity.kt": "
+",
+  "glance-canonical-layouts/references/CanonicalLayoutActivity.kt": "
+",
+  "glance-canonical-layouts/references/CollectionsKtx.kt": "
+",
+  "glance-canonical-layouts/references/collections/ActionListAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/CheckListAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/ImageGridAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/ImageTextListAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeActionListDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeCheckListDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeImageGridDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/data/FakeImageTextListDataRepository.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ActionListLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/CheckListLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/EmptyListContent.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ImageGridLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ImageTextListLayout.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/ListItem.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/NoDataContent.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyColumn.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyVerticalGrid.kt": "
+",
+  "glance-canonical-layouts/references/collections/layout/VerticalListItem.kt": "
+",
+  "glance-canonical-layouts/references/res/drawable/four_side_cookie_background.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_ac_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_add_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_app_logo.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_arrow_right_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_bulb_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_camera_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_checked_circle_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_circle_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_delete_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_door_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_edit_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_file_upload_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_grid_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_heart_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_home_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_image_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_info_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_mic_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_no_data_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_pin_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_power_settings_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_refresh_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_scrim_gradient.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_search_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_share_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_snooze_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_text_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_thermostat_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/drawable/sample_videocam_icon.xml": "
+",
+  "glance-canonical-layouts/references/res/values/dimens.xml": "
+",
+  "glance-canonical-layouts/references/res/values/strings.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_action_list_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_check_list_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_expressive_toolbar_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_full_bleed_image_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_image_grid_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_image_text_list_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_long_text_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_search_toolbar_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_text_with_image_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/res/xml/sample_toolbar_widget_info.xml": "
+",
+  "glance-canonical-layouts/references/text/FullBleedImageAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/text/LongTextAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/text/TextWithImageAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/text/data/FakeLongTextRespository.kt": "
+",
+  "glance-canonical-layouts/references/text/data/FakeTextWithImageRepository.kt": "
+",
+  "glance-canonical-layouts/references/text/layout/FullBleedImageLayout.kt": "
+",
+  "glance-canonical-layouts/references/text/layout/LongTextLayout.kt": "
+",
+  "glance-canonical-layouts/references/text/layout/TextWithImageLayout.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/ExpressiveToolbarAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/SearchToolBarAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/ToolBarAppWidget.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/Buttons.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/ExpressiveToolbarLayout.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/LayoutComponents.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/SearchToolBarLayout.kt": "
+",
+  "glance-canonical-layouts/references/toolbars/layout/ToolBarLayout.kt": "
+",
+  "glance-canonical-layouts/references/ui/theme/Color.kt": "
+",
+  "glance-canonical-layouts/references/ui/theme/Theme.kt": "
+",
+  "glance-canonical-layouts/references/ui/theme/Type.kt": "
+",
+  "glance-canonical-layouts/references/utils/ActionUtils.kt": "
+",
+  "glance-canonical-layouts/references/utils/FontUtils.kt": "
+",
+  "glance-canonical-layouts/references/utils/ImageAspectRatio.kt": "
+",
+  "glance-canonical-layouts/references/utils/ImageUtils.kt": "
+",
+  "glance-canonical-layouts/references/utils/PreviewAnnotations.kt": "
+",
+  "ink-app-builder/SKILL.md": "---
+name: ink-app-builder
+description: |-
+  Adds inking and freehand drawing capabilities to an Android app using Jetpack Ink (androidx.ink) and Compose. Use this skill when implementing stylus or tou",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-draw-stroke.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-geometry-apis.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-setup.md": "
+",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-state-preservation.md": "
+",
+  "ink-app-builder/references/drawing-and-brushes.md": "
+",
+  "ink-app-builder/references/editing-and-architecture.md": "
+",
+  "ink-app-builder/references/persistence-and-advanced.md": "
+",
+  "ink-custom-brush-builder/SKILL.md": "---
+name: ink-custom-brush-builder
+description: |-
+  Creates custom BrushFamily definitions for an Android app using Jetpack Ink (androidx.ink 1.1.0-alpha03 and higher). Use this skill when configurin",
+  "ink-custom-brush-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md": "
+",
+  "ink-custom-brush-builder/references/brush-behaviors.md": "
+",
+  "ink-custom-brush-builder/references/brush-structure.md": "
+",
+  "ink-custom-brush-builder/references/examples.md": "
+",
+  "ink-custom-brush-builder/references/textures-and-serialization.md": "
+",
+  "ios-to-android/SKILL.md": "---
+name: ios-to-android
+description: |-
+  Use for ANY task that ports or implements Android functionality from an iOS/Swift codebase — including single-feature tasks (BLE scanning, location/GPS track",
+  "ios-to-android/references/analysis-and-project-audit.md": "
+",
+  "ios-to-android/references/architecture-and-viewmodels.md": "
+",
+  "ios-to-android/references/background-tasks-workmanager.md": "
+",
+  "ios-to-android/references/bluetooth-ble.md": "
+",
+  "ios-to-android/references/camera-camerax.md": "
+",
+  "ios-to-android/references/database-coredata-to-room.md": "
+",
+  "ios-to-android/references/dependencies-and-concurrency.md": "
+",
+  "ios-to-android/references/dependency-injection-hilt.md": "
+",
+  "ios-to-android/references/health-connect.md": "
+",
+  "ios-to-android/references/in-app-billing.md": "
+",
+  "ios-to-android/references/location-fusedprovider.md": "
+",
+  "ios-to-android/references/navigation-compose.md": "
+",
+  "ios-to-android/references/permissions-runtime.md": "
+",
+  "ios-to-android/references/preferences-datastore.md": "
+",
+  "ios-to-android/references/project-setup-and-gradle.md": "
+",
+  "ios-to-android/references/push-notifications-fcm.md": "
+",
+  "ios-to-android/references/resources-and-assets.md": "
+",
+  "ios-to-android/references/screenshots-screengrab.md": "
+",
+  "ios-to-android/references/state-and-reactive-flows.md": "
+",
+  "ios-to-android/references/testing-unit-and-compose.md": "
+",
+  "ios-to-android/references/ui-animations.md": "
+",
+  "ios-to-android/references/ui-layout-swiftui-to-compose.md": "
+",
+  "jetpack-compose-performance/SKILL.md": "---
+name: jetpack-compose-performance
+description: |-
+  Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomp",
+  "jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md": "
+",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md": "
+",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md": "
+",
+  "jetpack-compose-performance/references/animation.md": "
+",
+  "jetpack-compose-performance/references/effects-and-threading.md": "
+",
+  "jetpack-compose-performance/references/graphics-performance.md": "
+",
+  "jetpack-compose-performance/references/layouts.md": "
+",
+  "jetpack-compose-performance/references/lazy-layouts.md": "
+",
+  "jetpack-compose-performance/references/state-and-stability.md": "
+",
   "leanback-to-compose-tv-migration/SKILL.md": "---
 name: leanback-to-compose-tv-migration
 description: |-
-  Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android Views, or S",
+  Migrate Android TV apps from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV (androidx.tv). Use w",
   "leanback-to-compose-tv-migration/references/android/training/tv/get-started/navigation.md": "
 ",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/browse.md": "
 ",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/index.md": "
+",
+  "litert-lm/SKILL.md": "---
+name: litert-lm
+description: |-
+  Builds an Android app running an open text LLM on-device (CPU or GPU) with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use it for a c",
+  "litert-lm/references/android/google/play/on-device-ai.md": "
+",
+  "litert-lm/references/get-a-model.md": "
+",
+  "litert-runtime/SKILL.md": "---
+name: litert-runtime
+description: |-
+  Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin with the CompiledModel API (CPU, GPU). Use it for any Android LiteRT or .",
+  "litert-runtime/references/android/google/play/on-device-ai.md": "
+",
+  "litert-runtime/references/migration.md": "
+",
+  "litert-runtime/references/play-services.md": "
+",
+  "litert-runtime/references/verify.md": "
 ",
   "media3-cast-integration/SKILL.md": "---
 name: media3-cast-integration
@@ -1652,6 +3043,14 @@ description: |-
 name: ml-kit-genai-prompt-api
 description: |-
   Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use stru",
+  "mlkit-agent-api/SKILL.md": "---
+name: mlkit-agent-api
+description: |-
+  Builds autonomous on-device agentic workflows in Android apps using the ML Kit GenAI Agent API powered by Gemini Nano and AICore. Use this skill when implem",
+  "mlkit-agent-api/references/session_lifecycle.md": "
+",
+  "mlkit-agent-api/references/tools_and_functions.md": "
+",
   "navigation-3/SKILL.md": "---
 name: navigation-3
 description: |-
@@ -1666,6 +3065,8 @@ description: |-
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicparcelable.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicsaveable.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/bottomsheet.md": "
@@ -1676,7 +3077,13 @@ description: |-
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-compositefilter.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-custommatcher.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-deeplinkkey.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-serializer.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-staticuri.md": "
 ",
@@ -1685,6 +3092,12 @@ description: |-
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-uriarguments.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialog.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialogscenedecorator.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dynamicfeature.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/interop.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/lifecycle-owner.md": "
 ",
@@ -1698,15 +3111,23 @@ description: |-
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/multiple-backstacks.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/navscenedecorator.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/passingarguments.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-event.md": "
 ",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-serializable.md": "
+",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/retain.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md": "
 ",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md": "
+",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/sharedviewmodel.md": "
 ",
   "navigation-3/references/android/guide/navigation/type-safe-destinations.md": "
 ",
@@ -1722,6 +3143,14 @@ description: |-
 ",
   "navigation-event/references/android/guide/navigation/navigation-event/setup.md": "
 ",
+  "phone-number-verification/SKILL.md": "---
+name: phone-number-verification
+description: |-
+  Verify user phone numbers without SMS in an Android app using the Credential Manager DigitalCredential API, OpenID4VP, and carrier-issued TS.43 to",
+  "phone-number-verification/references/android/identity/digital-credentials/credential-verifier/about-verifying-phone-numbers.md": "
+",
+  "phone-number-verification/references/android/identity/digital-credentials/implement-phone-number-verification.md": "
+",
   "play-billing-library-version-upgrade/SKILL.md": "---
 name: play-billing-library-version-upgrade
 description: |-
@@ -1736,25 +3165,31 @@ description: |-
 name: play-policy-insights
 description: |-
   Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store ",
+  "projected-hardware/SKILL.md": "---
+name: projected-hardware
+description: |-
+  Provides instructions and workflows for accessing and managing hardware on Android XR projected devices, such as audio glasses and display glasses. Use t",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md": "
+",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/check-availability.md": "
+",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/support-different-types.md": "
+",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md": "
+",
   "r8-analyzer/SKILL.md": "---
 name: r8-analyzer
 description: |-
-  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use when ",
-  "r8-analyzer/references/CONFIGURATION-ANALYZER.md": "
-",
+  Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this ",
   "r8-analyzer/references/CONFIGURATION.md": "
 ",
-  "r8-analyzer/references/KEEP-RULES-IMPACT-HIERARCHY.md": "
+  "r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md": "
 ",
-  "r8-analyzer/references/REDUNDANT-RULES.md": "
-",
-  "r8-analyzer/references/REFLECTION-GUIDE.md": "
+  "r8-analyzer/references/INSPECT-RULES.md": "
 ",
   "r8-analyzer/references/REPORT_FORMAT.md": "
 ",
   "r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md": "
-",
-  "r8-analyzer/references/android/training/testing/other-components/ui-automator.md": "
 ",
   "restore-credentials/SKILL.md": "---
 name: restore-credentials
@@ -1766,25 +3201,17 @@ description: |-
 ",
   "restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md": "
 ",
-  "styles/SKILL.md": "---
-name: styles
-description: |-
-  Use this skill to integrate the Jetpack Compose Styles API into an Android project. This skill guides you through upgrading dependencies, setting up component themes",
-  "styles/references/android/develop/ui/compose/designsystems/custom.md": "
+  "restore-credentials/references/android/identity/sign-in/test-restore-credentials.md": "
 ",
-  "styles/references/android/develop/ui/compose/styles/fundamentals.md": "
-",
-  "styles/references/android/develop/ui/compose/styles/state-animations.md": "
-",
-  "styles/references/android/develop/ui/compose/styles/styles-vs-modifiers.md": "
-",
-  "styles/references/android/develop/ui/compose/styles/theming.md": "
+  "restore-credentials/references/android/studio/preview/backup-restore-testing.md": "
 ",
   "testing-setup/SKILL.md": "---
 name: testing-setup
 description: |-
-  Analyze and create a testing strategy for native Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tes",
+  Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, scr",
   "testing-setup/references/android/develop/ui/compose/testing/common-patterns.md": "
+",
+  "testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md": "
 ",
   "testing-setup/references/android/studio/preview/compose-screenshot-testing.md": "
 ",
@@ -1796,7 +3223,7 @@ description: |-
   Provides a complete workflow for implementing verified email retrieval on Android Credential Manager API. Use this skill to integrate a secure, OTP-less emai",
   "verified-email/references/android/identity/credential-manager/index.md": "
 ",
-  "verified-email/references/android/identity/digital-credentials/credential-verifier.md": "
+  "verified-email/references/android/identity/digital-credentials/credential-verifier/request-credential.md": "
 ",
   "verified-email/references/android/identity/digital-credentials/email-verification-implementation.md": "
 ",
@@ -1811,119 +3238,129 @@ description: |-
   "wear-compose-m3/SKILL.md": "---
 name: wear-compose-m3
 description: |-
-  Expert guidance for working with Wear OS Compose Material3. Use this skill when creating, updating, or migrating Wear OS projects. This includes the android",
+  Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable apps. Covers creating, updating, and mi",
   "wear-compose-m3/references/android/training/wearables/compose/migrate-to-material3.md": "
 ",
-  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/ExpandableSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/ExpandableSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/PagerSamples.kt.md.txt": "
+  "wear-compose-m3/references/foundation/PagerSamples.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/RotarySamples.kt.md.txt": "
+  "wear-compose-m3/references/foundation/RotarySamples.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/ScalingLazyColumnSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md.txt": "
+  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/SwipeToRevealSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/AlertDialogSample.kt.md": "
 ",
-  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/AlertDialogSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/CardSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/CardSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/DatePickerSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md.txt": "
+  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/DatePickerSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/IconButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/IconButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ListHeaderSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ListHeaderSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md.txt": "
+  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PickerGroupSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PickerSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PickerGroupSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/PlaceholderSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PickerSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/PlaceholderSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/RadioButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ScaffoldSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/RadioButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ScaffoldSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SliderSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/StepperSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SliderSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/StepperSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TextButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TextButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TimePickerSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TimeTextSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TimePickerSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TimeTextSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md.txt": "
+  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md.txt": "
+  "wear-compose-m3/references/navigation3/SwipeDismissableSceneStrategySample.kt.md": "
 ",
-  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md.txt": "
+  "wear-widgets/SKILL.md": "---
+name: wear-widgets
+description: |-
+  Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidg",
+  "wear-widgets/references/previews-and-testing.md": "
+",
+  "wear-widgets/references/remote-compose-layouts.md": "
+",
+  "wear-widgets/references/state-and-actions.md": "
+",
+  "wear-widgets/references/widget-service-and-manifest.md": "
 ",
 }
 `;
 
 exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
 [
-  "adaptive/SKILL.md	12422B",
+  "adaptive/SKILL.md	21866B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md	1B",
@@ -1933,8 +3370,13 @@ exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/item-properties.md	1B",
   "adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md	1B",
-  "adaptive/references/android/develop/ui/compose/tooling/debug.md	1B",
   "adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md	1B",
+  "adaptive/references/android/guide/navigation/navigation-3/save-state.md	1B",
+  "adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md	1B",
+  "adaptive/references/custom_cursors.md	1B",
+  "adaptive/references/foldable-tabletop.md	1B",
+  "adaptive/references/keyboard_shortcuts.md	1B",
+  "adaptive/references/tooltips.md	1B",
   "agp-9-upgrade/SKILL.md	3340B",
   "agp-9-upgrade/references/android/build/migrate-to-built-in-kotlin.md	1B",
   "agp-9-upgrade/references/android/build/releases/agp-9-0-0-release-notes.md	1B",
@@ -1942,13 +3384,26 @@ exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
   "agp-9-upgrade/references/ksp-kapt.md	1B",
   "agp-9-upgrade/references/paparazzi-gradle-9.md	1B",
   "agp-9-upgrade/references/recipes.md	1B",
-  "android-cli/SKILL.md	14577B",
-  "android-cli/references/interact.md	1B",
-  "android-cli/references/journeys.md	1B",
-  "android-intent-security/SKILL.md	22948B",
-  "android-profiler/SKILL.md	1744B",
+  "android-cli/SKILL.md	33907B",
+  "android-for-cars-parked-apps/SKILL.md	18387B",
+  "android-for-cars-parked-apps/references/android/docs/quality-guidelines/car-app-quality/index.md	1B",
+  "android-intent-security/SKILL.md	23644B",
+  "android-jni-security/SKILL.md	30074B",
+  "android-jni-security/references/android/ndk/guides/jni-tips.md	1B",
+  "android-jni-security/references/android/privacy-and-security/risks/hardcoded-cryptographic-secrets.md	1B",
+  "android-jni-security/references/android/privacy-and-security/risks/use-of-native-code.md	1B",
+  "android-permissions-security/SKILL.md	29718B",
+  "android-permissions-security/references/android/guide/topics/manifest/permission-element.md	1B",
+  "android-permissions-security/references/android/guide/topics/permissions/overview.md	1B",
+  "android-permissions-security/references/android/privacy-and-security/risks/sender-of-pending-intents.md	1B",
+  "android-permissions-security/references/android/training/permissions/requesting.md	1B",
+  "android-profiler/SKILL.md	2986B",
   "android-profiler/references/env_setup.md	1B",
-  "appfunctions/SKILL.md	4476B",
+  "anr-audit-and-fix/SKILL.md	1558B",
+  "anr-audit-and-fix/references/anr_trace_report_template.md	1B",
+  "anr-audit-and-fix/references/risk_analysis_guide.md	1B",
+  "anr-audit-and-fix/references/trace_analysis_guide.md	1B",
+  "appfunctions/SKILL.md	5560B",
   "appfunctions/references/adb-interaction-testing.md	1B",
   "appfunctions/references/context.md	1B",
   "appfunctions/references/feature-discovery-analysis.md	1B",
@@ -1968,16 +3423,21 @@ exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
   "camerax/references/thermals.md	1B",
   "camerax/references/wear-os.md	1B",
   "camerax/references/xr.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/SKILL.md	22202B",
+  "credential-holder/SKILL.md	14503B",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/about-storing-digital-credentials.md	1B",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/handle-credential-issuance.md	1B",
+  "credential-holder/references/android/identity/digital-credentials/credential-holder/present-credentials.md	1B",
+  "credential-issuer/SKILL.md	10376B",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/issue-credentials.md	1B",
+  "credential-issuer/references/android/identity/digital-credentials/credential-issuer/keystore-attestation.md	1B",
+  "credential-issuer/references/android/identity/digital-credentials/index.md	1B",
+  "credential-verifier/SKILL.md	11147B",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/request-credential.md	1B",
+  "credential-verifier/references/android/identity/digital-credentials/credential-verifier/webview-request.md	1B",
+  "credential-verifier/references/android/identity/digital-credentials/index.md	1B",
+  "credential-verifier/references/android/identity/digital-credentials/trust-safety.md	1B",
+  "display-glasses-with-jetpack-compose-glimmer/SKILL.md	28084B",
   "display-glasses-with-jetpack-compose-glimmer/references/android/design/ui/ai-glasses/guides/interaction/inputs.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/buttons.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/cards.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/focus.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/icons.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/text.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/jetpack-compose-glimmer/title-chips.md	1B",
-  "display-glasses-with-jetpack-compose-glimmer/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/button-samples-source.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/button-source.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/card-samples-source.md	1B",
@@ -2001,7 +3461,7 @@ exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
   "display-glasses-with-jetpack-compose-glimmer/references/titlechip-samples-source.md	1B",
   "display-glasses-with-jetpack-compose-glimmer/references/titlechip-source.md	1B",
   "edge-to-edge/SKILL.md	14270B",
-  "engage-sdk-integration/SKILL.md	9345B",
+  "engage-sdk-integration/SKILL.md	9148B",
   "engage-sdk-integration/references/android/guide/playcore/engage/faq.md	1B",
   "engage-sdk-integration/references/android/guide/playcore/engage/food.md	1B",
   "engage-sdk-integration/references/android/guide/playcore/engage/healthandfitness.md	1B",
@@ -2030,11 +3490,168 @@ exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
   "engage-sdk-integration/references/schemas/tv.md	1B",
   "engage-sdk-integration/references/schemas/watch.md	1B",
   "engage-sdk-integration/references/troubleshooting.md	1B",
-  "leanback-to-compose-tv-migration/SKILL.md	34398B",
+  "glance-appwidget-updates-and-memory/SKILL.md	21591B",
+  "glance-appwidget-updates-and-memory/references/AndroidManifest.xml	1B",
+  "glance-appwidget-updates-and-memory/references/ClassicWidgetImageUpdater.kt	1B",
+  "glance-appwidget-updates-and-memory/references/FeedCollectionGlanceWidget.kt	1B",
+  "glance-appwidget-updates-and-memory/references/SampleGlanceWidget.kt	1B",
+  "glance-appwidget-updates-and-memory/references/WidgetBitmapUtils.kt	1B",
+  "glance-appwidget-updates-and-memory/references/WidgetStateAndActions.kt	1B",
+  "glance-appwidget-updates-and-memory/references/android/about/versions/17/behavior-changes-17.md	1B",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/compose/glance/create-app-widget.md	1B",
+  "glance-appwidget-updates-and-memory/references/android/develop/ui/views/appwidgets/index.md	1B",
+  "glance-appwidget-updates-and-memory/references/proguard-rules.pro	1B",
+  "glance-appwidget-updates-and-memory/references/res/xml/file_paths.xml	1B",
+  "glance-appwidget-updates-and-memory/references/res/xml/sample_widget_info.xml	1B",
+  "glance-canonical-layouts/SKILL.md	24517B",
+  "glance-canonical-layouts/references/ActionDemonstrationActivity.kt	1B",
+  "glance-canonical-layouts/references/CanonicalLayoutActivity.kt	1B",
+  "glance-canonical-layouts/references/CollectionsKtx.kt	1B",
+  "glance-canonical-layouts/references/collections/ActionListAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/CheckListAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/ImageGridAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/ImageTextListAppWidget.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeActionListDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeCheckListDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeImageGridDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/data/FakeImageTextListDataRepository.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ActionListLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/CheckListLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/EmptyListContent.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ImageGridLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ImageTextListLayout.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/ListItem.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/NoDataContent.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyColumn.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/RoundedScrollingLazyVerticalGrid.kt	1B",
+  "glance-canonical-layouts/references/collections/layout/VerticalListItem.kt	1B",
+  "glance-canonical-layouts/references/res/drawable/four_side_cookie_background.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_ac_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_add_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_app_logo.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_arrow_right_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_bulb_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_camera_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_checked_circle_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_circle_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_delete_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_door_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_edit_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_file_upload_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_grid_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_heart_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_home_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_image_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_info_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_mic_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_no_data_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_pin_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_power_settings_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_refresh_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_scrim_gradient.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_search_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_share_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_snooze_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_text_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_thermostat_icon.xml	1B",
+  "glance-canonical-layouts/references/res/drawable/sample_videocam_icon.xml	1B",
+  "glance-canonical-layouts/references/res/values/dimens.xml	1B",
+  "glance-canonical-layouts/references/res/values/strings.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_action_list_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_check_list_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_expressive_toolbar_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_full_bleed_image_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_image_grid_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_image_text_list_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_long_text_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_search_toolbar_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_text_with_image_widget_info.xml	1B",
+  "glance-canonical-layouts/references/res/xml/sample_toolbar_widget_info.xml	1B",
+  "glance-canonical-layouts/references/text/FullBleedImageAppWidget.kt	1B",
+  "glance-canonical-layouts/references/text/LongTextAppWidget.kt	1B",
+  "glance-canonical-layouts/references/text/TextWithImageAppWidget.kt	1B",
+  "glance-canonical-layouts/references/text/data/FakeLongTextRespository.kt	1B",
+  "glance-canonical-layouts/references/text/data/FakeTextWithImageRepository.kt	1B",
+  "glance-canonical-layouts/references/text/layout/FullBleedImageLayout.kt	1B",
+  "glance-canonical-layouts/references/text/layout/LongTextLayout.kt	1B",
+  "glance-canonical-layouts/references/text/layout/TextWithImageLayout.kt	1B",
+  "glance-canonical-layouts/references/toolbars/ExpressiveToolbarAppWidget.kt	1B",
+  "glance-canonical-layouts/references/toolbars/SearchToolBarAppWidget.kt	1B",
+  "glance-canonical-layouts/references/toolbars/ToolBarAppWidget.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/Buttons.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/ExpressiveToolbarLayout.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/LayoutComponents.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/SearchToolBarLayout.kt	1B",
+  "glance-canonical-layouts/references/toolbars/layout/ToolBarLayout.kt	1B",
+  "glance-canonical-layouts/references/ui/theme/Color.kt	1B",
+  "glance-canonical-layouts/references/ui/theme/Theme.kt	1B",
+  "glance-canonical-layouts/references/ui/theme/Type.kt	1B",
+  "glance-canonical-layouts/references/utils/ActionUtils.kt	1B",
+  "glance-canonical-layouts/references/utils/FontUtils.kt	1B",
+  "glance-canonical-layouts/references/utils/ImageAspectRatio.kt	1B",
+  "glance-canonical-layouts/references/utils/ImageUtils.kt	1B",
+  "glance-canonical-layouts/references/utils/PreviewAnnotations.kt	1B",
+  "ink-app-builder/SKILL.md	15085B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-draw-stroke.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-geometry-apis.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-setup.md	1B",
+  "ink-app-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-state-preservation.md	1B",
+  "ink-app-builder/references/drawing-and-brushes.md	1B",
+  "ink-app-builder/references/editing-and-architecture.md	1B",
+  "ink-app-builder/references/persistence-and-advanced.md	1B",
+  "ink-custom-brush-builder/SKILL.md	7031B",
+  "ink-custom-brush-builder/references/android/develop/ui/compose/touch-input/stylus-input/ink-api-brush-apis.md	1B",
+  "ink-custom-brush-builder/references/brush-behaviors.md	1B",
+  "ink-custom-brush-builder/references/brush-structure.md	1B",
+  "ink-custom-brush-builder/references/examples.md	1B",
+  "ink-custom-brush-builder/references/textures-and-serialization.md	1B",
+  "ios-to-android/SKILL.md	48558B",
+  "ios-to-android/references/analysis-and-project-audit.md	1B",
+  "ios-to-android/references/architecture-and-viewmodels.md	1B",
+  "ios-to-android/references/background-tasks-workmanager.md	1B",
+  "ios-to-android/references/bluetooth-ble.md	1B",
+  "ios-to-android/references/camera-camerax.md	1B",
+  "ios-to-android/references/database-coredata-to-room.md	1B",
+  "ios-to-android/references/dependencies-and-concurrency.md	1B",
+  "ios-to-android/references/dependency-injection-hilt.md	1B",
+  "ios-to-android/references/health-connect.md	1B",
+  "ios-to-android/references/in-app-billing.md	1B",
+  "ios-to-android/references/location-fusedprovider.md	1B",
+  "ios-to-android/references/navigation-compose.md	1B",
+  "ios-to-android/references/permissions-runtime.md	1B",
+  "ios-to-android/references/preferences-datastore.md	1B",
+  "ios-to-android/references/project-setup-and-gradle.md	1B",
+  "ios-to-android/references/push-notifications-fcm.md	1B",
+  "ios-to-android/references/resources-and-assets.md	1B",
+  "ios-to-android/references/screenshots-screengrab.md	1B",
+  "ios-to-android/references/state-and-reactive-flows.md	1B",
+  "ios-to-android/references/testing-unit-and-compose.md	1B",
+  "ios-to-android/references/ui-animations.md	1B",
+  "ios-to-android/references/ui-layout-swiftui-to-compose.md	1B",
+  "jetpack-compose-performance/SKILL.md	20382B",
+  "jetpack-compose-performance/references/android/develop/ui/compose/custom-modifiers.md	1B",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/backwards-write.md	1B",
+  "jetpack-compose-performance/references/android/develop/ui/compose/performance/stability/strongskipping.md	1B",
+  "jetpack-compose-performance/references/animation.md	1B",
+  "jetpack-compose-performance/references/effects-and-threading.md	1B",
+  "jetpack-compose-performance/references/graphics-performance.md	1B",
+  "jetpack-compose-performance/references/layouts.md	1B",
+  "jetpack-compose-performance/references/lazy-layouts.md	1B",
+  "jetpack-compose-performance/references/state-and-stability.md	1B",
+  "leanback-to-compose-tv-migration/SKILL.md	35429B",
   "leanback-to-compose-tv-migration/references/android/training/tv/get-started/navigation.md	1B",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/browse.md	1B",
   "leanback-to-compose-tv-migration/references/android/training/tv/playback/compose/index.md	1B",
-  "media3-cast-integration/SKILL.md	10537B",
+  "litert-lm/SKILL.md	18061B",
+  "litert-lm/references/android/google/play/on-device-ai.md	1B",
+  "litert-lm/references/get-a-model.md	1B",
+  "litert-runtime/SKILL.md	27306B",
+  "litert-runtime/references/android/google/play/on-device-ai.md	1B",
+  "litert-runtime/references/migration.md	1B",
+  "litert-runtime/references/play-services.md	1B",
+  "litert-runtime/references/verify.md	1B",
+  "media3-cast-integration/SKILL.md	10361B",
   "media3-cast-integration/references/android/media/media3/cast/create-castplayer.md	1B",
   "media3-cast-integration/references/android/media/media3/cast/customize-castoptions.md	1B",
   "media3-cast-integration/references/android/media/media3/cast/index.md	1B",
@@ -2046,129 +3663,149 @@ exports[`target 'junie' > output paths and sizes match snapshot 1`] = `
   "migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/setup-compose-dependencies-and-compiler.md	1B",
   "migrate-xml-views-to-jetpack-compose/references/identify-optimal-xml-candidate.md	1B",
   "migrate-xml-views-to-jetpack-compose/references/xml-layout-migration.md	1B",
-  "ml-kit-genai-prompt-api/SKILL.md	4024B",
-  "navigation-3/SKILL.md	6312B",
+  "ml-kit-genai-prompt-api/SKILL.md	4306B",
+  "mlkit-agent-api/SKILL.md	14119B",
+  "mlkit-agent-api/references/session_lifecycle.md	1B",
+  "mlkit-agent-api/references/tools_and_functions.md	1B",
+  "navigation-3/SKILL.md	8550B",
   "navigation-3/references/android/guide/navigation/navigation-3/index.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basic.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicparcelable.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/basicsaveable.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/bottomsheet.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/common-ui.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional-transitions.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-compositefilter.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-custommatcher.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-deeplinkkey.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-serializer.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-staticuri.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-uriarguments.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialog.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dialogscenedecorator.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/dynamicfeature.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/interop.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/lifecycle-owner.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/material-supportingpane.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-hilt.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-koin.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/multiple-backstacks.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/navscenedecorator.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/passingarguments.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-event.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-serializable.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/retain.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md	1B",
   "navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md	1B",
+  "navigation-3/references/android/guide/navigation/navigation-3/recipes/sharedviewmodel.md	1B",
   "navigation-3/references/android/guide/navigation/type-safe-destinations.md	1B",
   "navigation-event/SKILL.md	12861B",
   "navigation-event/references/android/guide/navigation/navigation-event/dispatcher.md	1B",
   "navigation-event/references/android/guide/navigation/navigation-event/handle-back.md	1B",
   "navigation-event/references/android/guide/navigation/navigation-event/index.md	1B",
   "navigation-event/references/android/guide/navigation/navigation-event/setup.md	1B",
+  "phone-number-verification/SKILL.md	12607B",
+  "phone-number-verification/references/android/identity/digital-credentials/credential-verifier/about-verifying-phone-numbers.md	1B",
+  "phone-number-verification/references/android/identity/digital-credentials/implement-phone-number-verification.md	1B",
   "play-billing-library-version-upgrade/SKILL.md	5466B",
   "play-billing-library-version-upgrade/references/android/google/play/billing/release-notes.md	1B",
   "play-billing-library-version-upgrade/references/migration-logic.md	1B",
   "play-billing-library-version-upgrade/references/version-checklist.md	1B",
-  "play-policy-insights/SKILL.md	7828B",
-  "r8-analyzer/SKILL.md	4410B",
-  "r8-analyzer/references/CONFIGURATION-ANALYZER.md	1B",
+  "play-policy-insights/SKILL.md	7826B",
+  "projected-hardware/SKILL.md	2421B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/access-hardware-projected-context.md	1B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/check-availability.md	1B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/glasses/support-different-types.md	1B",
+  "projected-hardware/references/android/develop/xr/jetpack-xr-sdk/request-hardware-permissions.md	1B",
+  "r8-analyzer/SKILL.md	6125B",
   "r8-analyzer/references/CONFIGURATION.md	1B",
-  "r8-analyzer/references/KEEP-RULES-IMPACT-HIERARCHY.md	1B",
-  "r8-analyzer/references/REDUNDANT-RULES.md	1B",
-  "r8-analyzer/references/REFLECTION-GUIDE.md	1B",
+  "r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md	1B",
+  "r8-analyzer/references/INSPECT-RULES.md	1B",
   "r8-analyzer/references/REPORT_FORMAT.md	1B",
   "r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md	1B",
-  "r8-analyzer/references/android/training/testing/other-components/ui-automator.md	1B",
-  "restore-credentials/SKILL.md	24379B",
+  "restore-credentials/SKILL.md	41622B",
   "restore-credentials/references/android/guide/topics/manifest/application-element.md	1B",
   "restore-credentials/references/android/identity/passkeys/create-passkeys.md	1B",
   "restore-credentials/references/android/identity/passkeys/sign-in-with-passkeys.md	1B",
-  "styles/SKILL.md	8824B",
-  "styles/references/android/develop/ui/compose/designsystems/custom.md	1B",
-  "styles/references/android/develop/ui/compose/styles/fundamentals.md	1B",
-  "styles/references/android/develop/ui/compose/styles/state-animations.md	1B",
-  "styles/references/android/develop/ui/compose/styles/styles-vs-modifiers.md	1B",
-  "styles/references/android/develop/ui/compose/styles/theming.md	1B",
-  "testing-setup/SKILL.md	9048B",
+  "restore-credentials/references/android/identity/sign-in/test-restore-credentials.md	1B",
+  "restore-credentials/references/android/studio/preview/backup-restore-testing.md	1B",
+  "testing-setup/SKILL.md	10091B",
   "testing-setup/references/android/develop/ui/compose/testing/common-patterns.md	1B",
+  "testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md	1B",
   "testing-setup/references/android/studio/preview/compose-screenshot-testing.md	1B",
   "testing-setup/references/android/training/dependency-injection/hilt-testing.md	1B",
-  "verified-email/SKILL.md	20003B",
+  "verified-email/SKILL.md	19676B",
   "verified-email/references/android/identity/credential-manager/index.md	1B",
-  "verified-email/references/android/identity/digital-credentials/credential-verifier.md	1B",
+  "verified-email/references/android/identity/digital-credentials/credential-verifier/request-credential.md	1B",
   "verified-email/references/android/identity/digital-credentials/email-verification-implementation.md	1B",
   "verified-email/references/android/identity/digital-credentials/email-verification.md	1B",
   "verified-email/references/android/identity/digital-credentials/index.md	1B",
   "verified-email/references/android/identity/passkeys/create-passkeys.md	1B",
   "verified-email/references/android/identity/sign-in/credential-manager-webview.md	1B",
-  "wear-compose-m3/SKILL.md	39852B",
+  "wear-compose-m3/SKILL.md	43988B",
   "wear-compose-m3/references/android/training/wearables/compose/migrate-to-material3.md	1B",
-  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/ExpandableSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/PagerSamples.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/RotarySamples.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/ScalingLazyColumnSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/SwipeToRevealSample.kt.md.txt	1B",
-  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/AlertDialogSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/CardSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/DatePickerSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/IconButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ListHeaderSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PickerGroupSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PickerSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/PlaceholderSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/RadioButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ScaffoldSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SliderSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/StepperSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TextButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TimePickerSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TimeTextSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md.txt	1B",
-  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md.txt	1B",
+  "wear-compose-m3/references/foundation/AmbientModeSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/CurvedWorldSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/ExpandableSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/HierarchicalFocusSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/PagerSamples.kt.md	1B",
+  "wear-compose-m3/references/foundation/RotarySamples.kt.md	1B",
+  "wear-compose-m3/references/foundation/SwipeToDismissBoxSample.kt.md	1B",
+  "wear-compose-m3/references/foundation/TransformingLazyColumnSample.kt.md	1B",
+  "wear-compose-m3/references/material3/AlertDialogSample.kt.md	1B",
+  "wear-compose-m3/references/material3/AnimatedTextSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ButtonGroupSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/CardSample.kt.md	1B",
+  "wear-compose-m3/references/material3/CheckboxButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ConfirmationDialogSample.kt.md	1B",
+  "wear-compose-m3/references/material3/CurvedTextSamples.kt.md	1B",
+  "wear-compose-m3/references/material3/DatePickerSample.kt.md	1B",
+  "wear-compose-m3/references/material3/DynamicColorSchemeSample.kt.md	1B",
+  "wear-compose-m3/references/material3/EdgeButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/FadingExpandingLabelSample.kt.md	1B",
+  "wear-compose-m3/references/material3/IconButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/IconToggleButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/LevelIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/LinearProgressIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ListHeaderSample.kt.md	1B",
+  "wear-compose-m3/references/material3/OneHandedGestureSamples.kt.md	1B",
+  "wear-compose-m3/references/material3/OpenOnPhoneDialogSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PageIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PagerScaffoldSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PickerGroupSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PickerSample.kt.md	1B",
+  "wear-compose-m3/references/material3/PlaceholderSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ProgressIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/RadioButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ScaffoldSample.kt.md	1B",
+  "wear-compose-m3/references/material3/ScrollAwaySample.kt.md	1B",
+  "wear-compose-m3/references/material3/ScrollIndicatorSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SliderSample.kt.md	1B",
+  "wear-compose-m3/references/material3/StepperSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SurfaceTransformationSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SwipeToDismissBoxSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SwipeToRevealSample.kt.md	1B",
+  "wear-compose-m3/references/material3/SwitchButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TextButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TextToggleButtonSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TimePickerSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TimeTextSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TransformationSpecSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TransformingLazyColumnNotificationsSample.kt.md	1B",
+  "wear-compose-m3/references/material3/TransformingLazyColumnSample.kt.md	1B",
+  "wear-compose-m3/references/navigation3/SwipeDismissableSceneStrategySample.kt.md	1B",
+  "wear-widgets/SKILL.md	12651B",
+  "wear-widgets/references/previews-and-testing.md	1B",
+  "wear-widgets/references/remote-compose-layouts.md	1B",
+  "wear-widgets/references/state-and-actions.md	1B",
+  "wear-widgets/references/widget-service-and-manifest.md	1B",
 ]
 `;
